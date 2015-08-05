@@ -3,7 +3,7 @@
 * [Status](#status)
   * [Current](#current)
   * [Future Milestones](#future-milestones)
-  * [Adoption Readiness Report](#adoption-readiness-report)
+  * [Adoption Readiness Roadmap](#adoption-readiness-roadmap)
 * [Documents/Activities](#documentsactivities)
   * [EDUPUB Profile](#edupub-profile)
   * [Related Specifications](#related-specifications)
@@ -37,9 +37,9 @@ The next projected milestone is publication of another Draft Specification in th
 
 The profile is expected to reach Recommendation in 2016.
 
-### Adoption Readiness Report ###
+### Adoption Readiness Roadmap ###
 
-An adoption readiness report will be published after the profile has reached Proposed Specification status.
+An adoption readiness roadmap will be published after the profile has reached Proposed Specification status.
 
 ## Documents/Activities ##
 ### EDUPUB Profile ###
