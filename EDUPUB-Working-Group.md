@@ -11,7 +11,7 @@
     * [Distributable Objects](#distributable-objects)
 * [Meetings](#meetings)
   * [Teleconferences](#teleconferences)
-  * [Face-to-Face Meetings](##face-to-face-meetings)
+  * [Face-to-Face Meetings](#face-to-face-meetings)
 * [Members](#members)
   * [Chairs](#chairs)
   * [Working Group](#working-group)
