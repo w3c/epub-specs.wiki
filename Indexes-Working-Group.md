@@ -39,7 +39,7 @@ The EPUB Indexes specification is currently a Proposed Specifications. Membershi
 The next, and final, projected milestone is publication of a Recommended Specification in the Fall of 2015.
 
 ### Adoption Readiness Roadmap ###
-An [adoption readiness roadmap](https://drive.google.com/open?id=1mhd8fjp9M2DVMjgGrubHEIeiOUvnRSnx5OfXo_q5okw) is available for review.
+An [adoption readiness roadmap](http://www.idpf.org/epub/idx/roadmap.html) is available for review.
 
 ## Documents/Activities ##
 This section contains links to in-progress or interim documents.
