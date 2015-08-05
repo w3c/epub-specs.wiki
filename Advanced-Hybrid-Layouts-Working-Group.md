@@ -16,9 +16,11 @@
   * [General](#general)
   * [Reporting Issues](#reporting-issues)
 
-## Charter ##
+## Overview ##
+The Advanced/Hybrid Layouts working group intends to publish a set of modular specifications that extends EPUB3 functionality to better meet the full needs of the ecosystem with regards to user and context adaptation and reading of image-based publications such as comics and magazines
 
-The Advanced Hybrid Layouts working group is operating under a [charter](http://idpf.org/charters/2012/layout/ahl.html)
+## Charter ##
+The Advanced/Hybrid Layouts working group is operating under a [charter](http://idpf.org/charters/2012/layout/ahl.html)
 granted by the IDPF membership.
 
 ## Status ##
