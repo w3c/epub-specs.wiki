@@ -106,4 +106,4 @@ For general questions about the specifications, such as how to create content th
 ### Reporting Issues ###
 The working group's preferred method for reporting bugs in the specifications is the [github issue tracker](https://github.com/IDPF/epub-revision/issues).
 
-IDPF members may also raise issues on the EPUB working group's mailing list. Please use the prefix "[AHL]" at the start of your email subject line.
+IDPF members may also raise issues on the EPUB working group's [mailing list](https://groups.google.com/forum/#!forum/epub-working-group). Please use the prefix "[AHL]" at the start of your email subject line.
