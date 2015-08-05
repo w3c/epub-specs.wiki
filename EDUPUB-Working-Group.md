@@ -4,9 +4,6 @@
   * [Current](#current)
   * [Future Milestones](#future-milestones)
   * [Adoption Readiness Report](#adoption-readiness-report)
-* [Contact](#contact)
-  * [General](#general)
-  * [Reporting Issues](#reporting-issues)
 * [Documents/Activities](#documentsactivities)
   * [EDUPUB Profile](#edupub-profile)
   * [Related Specifications](#related-specifications)
@@ -19,6 +16,9 @@
   * [Chairs](#chairs)
   * [Working Group](#working-group)
   * [Participate](#participate)
+* [Contact](#contact)
+  * [General](#general)
+  * [Reporting Issues](#reporting-issues)
 
 ## Overview ##
 Digital content in education has the potential to significantly improve learning outcomes, as it can better support accessibility, adapt to individual learning modes, increase engagement and experiential learning through interactivity, provide immediate assessments and analytics, and increase social connectivity.
@@ -40,17 +40,6 @@ The profile is expected to reach Recommendation in 2016.
 ### Adoption Readiness Report ###
 
 An adoption readiness report will be published after the profile has reached Proposed Specification status.
-
-## Contact ##
-### General ###
-Please direct general inquiries about the working group, such as how to join, to Markus Gylling (markus@idpf.org).
-
-For general questions about EDUPUB, such as what it is or how to create content that conforms to it, please use the [IDPF forums](http://www.idpf.org/forums/).
-
-### Reporting Issues ###
-The working group's preferred method for reporting bugs in the specifications is the [github issue tracker](https://github.com/IDPF/epub-revision/issues).
-
-IDPF members may also raise issues on the EPUB working group's mailing list. Please use the prefix "[EDUPUB]" at the start of your email subject line.
 
 ## Documents/Activities ##
 ### EDUPUB Profile ###
@@ -139,3 +128,14 @@ Teleconference calls are held weekly on Thursdays at 21UTC during periods of act
 Anyone who belongs to a member organization of the IDPF may join the working group. For information on joining the IDPF, please refer to idpf.org.
 
 Now that work on the profile has started, please first contact the chairs to join working group calls and participate in development.
+
+## Contact ##
+### General ###
+Please direct general inquiries about the working group, such as how to join, to Markus Gylling (markus@idpf.org).
+
+For general questions about EDUPUB, such as what it is or how to create content that conforms to it, please use the [IDPF forums](http://www.idpf.org/forums/).
+
+### Reporting Issues ###
+The working group's preferred method for reporting bugs in the specifications is the [github issue tracker](https://github.com/IDPF/epub-revision/issues).
+
+IDPF members may also raise issues on the EPUB working group's mailing list. Please use the prefix "[EDUPUB]" at the start of your email subject line.
