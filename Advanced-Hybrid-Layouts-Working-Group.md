@@ -33,9 +33,9 @@ The next, and final, projected milestone is publication of Recommended Specifica
 ### Adoption Readiness Roadmap ###
 Adoption readiness roadmaps are now available for the following specifications:
 
-* [EPUB Multiple-Rendition Publications 1.0](https://drive.google.com/open?id=1KQ7Vri9tKXRqfWfdb86uUit3xJN97YXBg_fSB34nliY)
-* [EPUB Region-Based Navigation 1.0](https://drive.google.com/open?id=1oLrqmm4QBIuT8spvck8YbuPy0pA2KQKD05fLQ2eNcy0)
-* [EPUB Previews 1.0](https://drive.google.com/open?id=1AtXgSXdVqKCk4DKANV8oXxWILAE4aUIwI-NcrLRs8r0)
+* [EPUB Multiple-Rendition Publications 1.0](http://www.idpf.org/epub/renditions/multiple/roadmap.html)
+* [EPUB Region-Based Navigation 1.0](http://www.idpf.org/epub/renditions/region-nav/roadmap.html)
+* [EPUB Previews 1.0](http://www.idpf.org/epub/previews/roadmap.html)
 
 ## Documents/Activities ##
 
