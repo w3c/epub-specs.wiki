@@ -30,7 +30,7 @@ The EDUPUB profile is being developed under the charter of the EPUB 3 Working Gr
 
 ## Status ##
 ### Current ###
-The profile has currently reached Draft Specification status.
+The profile reached Draft Specification status on July 28, 2015.
 
 ### Future Milestones ###
 The next projected milestone is publication of another Draft Specification in the Fall of 2015.
