@@ -54,8 +54,8 @@ Teleconference calls are no longer being held.
 
 ### Face-to-Face Meetings ###
 
-* Palo Alto, USA - January 13-14, 2013 - [Agenda](AHLFirstF2F.md), [Minutes](https://docs.google.com/document/d/1eU_qkSeJE8sPOi1kKQaMhEDYv6Ak7_0zW23Vw83axsk/edit)
-* London, England - April 18-19, 2013  - [Agenda](AHLSecondF2F.md), [Minutes](https://docs.google.com/document/d/17XwRZdCrKz6nvgHq1ksVAIDZb7FNjDRk64laYmOj1OY/edit)
+* Palo Alto, USA - January 13-14, 2013 - [Agenda](https://github.com/IDPF/epub-revision/tree/wikiAHLFirstF2F.md), [Minutes](https://docs.google.com/document/d/1eU_qkSeJE8sPOi1kKQaMhEDYv6Ak7_0zW23Vw83axsk/edit)
+* London, England - April 18-19, 2013  - [Agenda](https://github.com/IDPF/epub-revision/tree/wikiAHLSecondF2F.md), [Minutes](https://docs.google.com/document/d/17XwRZdCrKz6nvgHq1ksVAIDZb7FNjDRk64laYmOj1OY/edit)
 
 ## Members ##
 ### Chairs ###
