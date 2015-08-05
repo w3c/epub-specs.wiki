@@ -1,5 +1,3 @@
-
-# EDUPUB Working Group Home Page #
 ## Overview ##
 Digital content in education has the potential to significantly improve learning outcomes, as it can better support accessibility, adapt to individual learning modes, increase engagement and experiential learning through interactivity, provide immediate assessments and analytics, and increase social connectivity.
 
