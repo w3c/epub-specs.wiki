@@ -7,7 +7,6 @@
 * [Documents/Activities](#documentsactivities)
   * [EDUPUB Profile](#edupub-profile)
   * [Related Specifications](#related-specifications)
-    * [Scriptable Components](#scriptable-components)
     * [Distributable Objects](#distributable-objects)
 * [Meetings](#meetings)
   * [Teleconferences](#teleconferences)
@@ -52,17 +51,6 @@ Working drafts for commenting:
   * [EDUPUB Structural Semantics Vocabulary](https://docs.google.com/document/d/1_Tzeq5xwdwLhSdaHStvAthhOFu9UuT8yFmK787yw420/edit)
 
 ### Related Specifications ###
-#### Scriptable Components ####
-  * Discussions
-    * [Current](https://groups.google.com/forum/#!forum/epub-working-group)
-    * [Old](https://groups.google.com/forum/#!forum/epub-widgets-discuss)
-  * [EPUB Widget Packaging and Integration](http://www.idpf.org/epub/widgets)
-  * EPUB Scriptable Components
-
-Working drafts for commenting:
-  * [EPUB Widget Packaging and Integration](https://docs.google.com/document/d/183O0uUMmILXUrv6NeUQssUT5tn9haY65lKyTdiZ9gDg/edit)
-  * [EPUB Scriptable Components](https://docs.google.com/document/d/1tMf3dSNBS7JIpn5A_WJ8_8DFhRb9domDQ7lHe7jlmUA/edit)
-
 #### Distributable Objects ####
 
   * [EPUB Distributable Objects](http://www.idpf.org/epbu/do)
