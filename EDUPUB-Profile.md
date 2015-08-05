@@ -138,4 +138,4 @@ For general questions about EDUPUB, such as what it is or how to create content 
 ### Reporting Issues ###
 The working group's preferred method for reporting bugs in the specifications is the [github issue tracker](https://github.com/IDPF/epub-revision/issues).
 
-IDPF members may also raise issues on the EPUB working group's mailing list. Please use the prefix "[EDUPUB]" at the start of your email subject line.
+IDPF members may also raise issues on the EPUB working group's [mailing list](https://groups.google.com/forum/#!forum/epub-working-group). Please use the prefix "[EDUPUB]" at the start of your email subject line.
