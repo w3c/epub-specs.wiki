@@ -50,29 +50,29 @@ An [adoption readiness roadmap](https://drive.google.com/open?id=1dHZO7tuz5AiWMH
 ### Use Cases ###
 
   * [Use Case Prioritization Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AgaNbXmzpYW1dHdmRFZCelBWb3VWMVVzMDlpX1dLckE)
-  * [Simple List of Use Cases by Priority Group](DictionaryUseCasesByPriority.md)
+  * [Simple List of Use Cases by Priority Group](https://github.com/IDPF/epub-revision/blob/wiki/DictionaryUseCasesByPriority.md)
 
 ### Markup Discussions ###
 
-  * [Minimum Semantic Expression List (from June 3rd F2F meeting)](DictionariesMinimumSemanticExpression.md)
-  * [Pseudomarkup Sandbox](DictionariesPseudomarkup.md)
-  * [HTML5 Markup](DictionariesMarkup.md)
+  * [Minimum Semantic Expression List (from June 3rd F2F meeting)](https://github.com/IDPF/epub-revision/blob/wiki/DictionariesMinimumSemanticExpression.md)
+  * [Pseudomarkup Sandbox](https://github.com/IDPF/epub-revision/blob/wiki/DictionariesPseudomarkup.md)
+  * [HTML5 Markup](https://github.com/IDPF/epub-revision/blob/wiki/DictionariesMarkup.md)
   * [Proposal for Additional Miscellaneous Semantics](https://docs.google.com/document/d/11_YI_UIdxvnmtvMybQba8ZWIwATQwo2da6NSswngzxI/edit)
-  * [XML Markup for Dictionary Search Index](DictionaryIndex.md)
+  * [XML Markup for Dictionary Search Index](https://github.com/IDPF/epub-revision/blob/wiki/DictionaryIndex.md)
   * [Package Metadata for Dictionaries/Glossaries](https://docs.google.com/document/d/1xEe7uE0DDMD3vojUhkXrTFvgCRihbCkh_J9nbSH_SNA/edit)
 
 ### Sample Dictionary Entries (HTML5 Markup) ###
 
-  * [English (MW)](DictionaryHTML5Sandbox.md)
-  * [English-German (PONS): "colour"](ColourPONS.md)
-  * [English-German (PONS): "go"](go.md)
-  * [French-English (MW)](BilingualDictionaryMarkup.md)
+  * [English (MW)](https://github.com/IDPF/epub-revision/blob/wiki/DictionaryHTML5Sandbox.md)
+  * [English-German (PONS): "colour"](https://github.com/IDPF/epub-revision/blob/wiki/ColourPONS.md)
+  * [English-German (PONS): "go"](https://github.com/IDPF/epub-revision/blob/wiki/go.md)
+  * [French-English (MW)](https://github.com/IDPF/epub-revision/blob/wiki/BilingualDictionaryMarkup.md)
 
 ### Sample Dictionary Entries (Raw) ###
 
-  * [English (ODE)](DictionaryExampleEnglishODE.md)
-  * [Japanese (Super Daijirin)](DictionaryExampleJapanese.md)
-  * [French-English (MW)](DictionaryExampleFrenchMW.md)
+  * [English (ODE)](https://github.com/IDPF/epub-revision/blob/wiki/DictionaryExampleEnglishODE.md)
+  * [Japanese (Super Daijirin)](https://github.com/IDPF/epub-revision/blob/wiki/DictionaryExampleJapanese.md)
+  * [French-English (MW)](https://github.com/IDPF/epub-revision/blob/wiki/DictionaryExampleFrenchMW.md)
 
 ### Proposed Additional Use Cases ###
 
