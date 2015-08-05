@@ -125,7 +125,7 @@ Teleconference calls are held weekly on Thursdays at 21UTC during periods of act
   * Metcalfe, David (Invited Expert)
 
 ### Participate ###
-Anyone who belongs to a member organization of the IDPF may join the working group. For information on joining the IDPF, please refer to idpf.org.
+Anyone who belongs to a member organization of the IDPF may join the EPUB Working Group. For information on joining the IDPF, please refer to idpf.org.
 
 Now that work on the profile has started, please first contact the chairs to join working group calls and participate in development.
 
