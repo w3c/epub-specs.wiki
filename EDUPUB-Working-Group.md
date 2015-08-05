@@ -69,7 +69,7 @@ Working drafts for commenting:
   * [Working Draft](https://docs.google.com/document/d/1Ofy-rXs_79qJmvZnOoSazRnRuKUOd2saJeBkxBynYpI/edit)
 
 ## Meetings ##
-### Telconferences ###
+### Teleconferences ###
 Teleconference calls are held weekly on Thursdays at 21UTC during periods of active development.
 
 *Note: Teleconefereces are currently suspended.*
