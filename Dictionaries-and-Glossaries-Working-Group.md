@@ -39,7 +39,7 @@ The EPUB Dictionaries and Glossaries specification is currently a Proposed Speci
 The next, and final, projected milestone is publication of a Recommended Specification in the Fall of 2015.
 
 ### Adoption Readiness Roadmap ###
-An [adoption readiness roadmap](https://drive.google.com/open?id=1dHZO7tuz5AiWMHL88krLycJng7Cwbx6-9n66iRoTmPA) is available for review.
+An [adoption readiness roadmap](http://www.idpf.org/epub/dict/roadmap.html) is available for review.
 
 ## Documents/Activities ##
 
