@@ -20,6 +20,7 @@
   * [Reporting Issues](#reporting-issues)
 
 ## Overview ##
+The EPUB 3.1 revision is the first major revision of EPUB 3 standard. This revision to the EPUB core specifications will focus on consolidation, simplification, and dependency updates, as well as addition of a select set of new features.
 
 ## Charter ##
 The EPUB 3.1 revision is operating under a <a href="http://www.idpf.org/charters/2015/epub">charter</a> granted by the IDPF membership.
