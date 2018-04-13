@@ -1,7 +1,7 @@
 
-#EPUB 3.2 Proposal
+# EPUB 3.2 Proposal
 
-##Introduction
+## Introduction
 
 EPUB 3.2 is envisioned to recast EPUB 3.1 as a wholly backward compatible update to EPUB 3.0.1 while still incorporating most features and changes found in EPUB 3.1. EPUB 3.1 would be withdrawn/superseded after the publication of EPUB 3.2. The design criteria include:
 
@@ -10,7 +10,7 @@ EPUB 3.2 is envisioned to recast EPUB 3.1 as a wholly backward compatible update
 * Introduce those features of EPUB 3.1 which are required for proper handling of encrypted content, e.g. via Readium LCP.
 
 
-##Rationale
+## Rationale
 
 * No commercial EPUB 3.1 publications have been sold, since epubcheck does not support EPUB 3.1.
 * EPUB 3.1 requires non-negligible adoption costs due to the change in version number in the package file (e.g., updating workflows and production tools, potentially supporting 3.0 and 3.1 during a transition phase both in workflows and supply chains, requiring reading systems to add support both 3.1 rendering while retaining 3.0 support). The business advantages provided by 3.1 (e.g., WOFF 2.0, SFNT, commitment to future HTML and SVG versions, recommendation that publications and Reading Systems confirm with EPUB Accessibility 1.0) are retained in 3.2.
