@@ -1,13 +1,14 @@
 # Spec
 
-* merge core media types list into spec #1037
 
 * update definition of superseded #1025
 
-* remove alt style tags #1023
 
 
 # Content Docs
+
+* remove alt style tags #1023 ( see http://www.idpf.org/epub/301/spec/epub-contentdocs.html#sec-xhtml-alternate-style-tags)
+
 
 * removed constraint on values of `epub:type` attribute #1039
 
@@ -29,4 +30,3 @@
 * deprecate `rendition:spread="portrait"` #570
 
 * allow more than one alternate-script  to be attached to metadata property #1020
-
