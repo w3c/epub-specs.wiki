@@ -4,7 +4,8 @@
 * Fate of `epub: type`
 * Fate of multiple renditions
 * Fate of satellite specs
-* Inline formatting in `nav` https://github.com/w3c/epub-specs/issues/1191
+* Inline formatting in `nav` 
+   * https://github.com/w3c/epub-specs/issues/1191
 * scripting 
   * https://github.com/w3c/epub-specs/issues/716
 * origins
