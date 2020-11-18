@@ -5,5 +5,10 @@
 * Fate of satellite specs
 * Inline formatting in `nav` https://github.com/w3c/epub-specs/issues/1191
 * scripting 
+  * https://github.com/w3c/epub-specs/issues/716
 * origins
-* remote content https://github.com/w3c/epub-specs/issues/1061
+* remote content 
+    * https://github.com/w3c/epub-specs/issues/1061
+* complex layout 
+    * https://github.com/w3c/epub-specs/issues/588
+    * https://github.com/w3c/epub-specs/issues/738
