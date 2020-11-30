@@ -6,8 +6,7 @@ In the European Accessibility Act, functional requirements are listed in Annex I
 
 In order to build the following mapping table, the 2 considered sections are here copied:
 
-**Section III**
-**General accessibility requirements related to all services covered by this Directive in accordance with Article 2(2)**
+**Section III General accessibility requirements related to all services covered by this Directive in accordance with Article 2(2)**
 
 The provision of services in order to maximise their foreseeable use by persons with disabilities, shall be achieved by:
 
@@ -34,8 +33,7 @@ The provision of services in order to maximise their foreseeable use by persons 
 (d) where available, support services (help desks, call centres, technical support, relay services and training services) providing information on the accessibility of the service and its compatibility with assistive technologies, in accessible modes of communication.
 
 
-**Section IV**
-**Additional accessibility requirements related to specific services **
+**Section IV Additional accessibility requirements related to specific services **
 
 **(f) E-books:**
 
