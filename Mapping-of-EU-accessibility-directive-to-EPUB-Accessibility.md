@@ -52,8 +52,8 @@ The provision of services in order to maximise their foreseeable use by persons 
 
 |Functional requirements - EU accessibility directive | Normative requirements of EPUB Accessibility | Comments |
 |----|----|---|
-|Section III|----|----|
-| The provision of services in order to maximise their foreseeable use by persons with disabilities, shall be achieved by:| | |
+| Section III
+The provision of services in order to maximise their foreseeable use by persons with disabilities, shall be achieved by:| | |
 |(a) ensuring the accessibility of the products used in the provision of the service, in accordance with Section I of this Annex and, where applicable, Section II thereof;|||
 |(b) providing information about the functioning of the service, and where products are used in the provision of the service, its link to these products as well as information about their accessibility characteristics and interoperability with assistive devices and facilities:|----|----|
 |    (i) making the information available via more than one sensory channel;|||
