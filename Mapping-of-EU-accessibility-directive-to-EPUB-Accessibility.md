@@ -56,13 +56,13 @@ The provision of services in order to maximise their foreseeable use by persons 
 | The provision of services in order to maximise their foreseeable use by persons with disabilities, shall be achieved by:| | |
 |(a) ensuring the accessibility of the products used in the provision of the service, in accordance with Section I of this Annex and, where applicable, Section II thereof;|||
 |(b) providing information about the functioning of the service, and where products are used in the provision of the service, its link to these products as well as information about their accessibility characteristics and interoperability with assistive devices and facilities:|----|----|
-|  (i) making the information available via more than one sensory channel;|||
-|  (ii) presenting the information in an understandable way;|||
-|  (iii) presenting the information to users in ways they can perceive;|||
-|  (iv) allowing alternative renditions of the content and its interoperability with a variety of assistive technologies, in such a way that it is perceivable, understandable, operable and robust;|||
-|  (v) presenting in fonts of adequate size and suitable shape, taking into account foreseeable conditions of use and using sufficient contrast, as well as adjustable spacing between letters, lines and paragraphs;|||
-|  (vi) supplementing any non-textual content with an alternative presentation of that content; and|||
-|  (vii) providing electronic information needed in the provision of the service in a consistent and adequate way by making it perceivable, operable, understandable and robust;
+|   (i) making the information available via more than one sensory channel;|||
+|   (ii) presenting the information in an understandable way;|||
+|   (iii) presenting the information to users in ways they can perceive;|||
+|   (iv) allowing alternative renditions of the content and its interoperability with a variety of assistive technologies, in such a way that it is perceivable, understandable, operable and robust;|||
+|   (v) presenting in fonts of adequate size and suitable shape, taking into account foreseeable conditions of use and using sufficient contrast, as well as adjustable spacing between letters, lines and paragraphs;|||
+|   (vi) supplementing any non-textual content with an alternative presentation of that content; and|||
+|   (vii) providing electronic information needed in the provision of the service in a consistent and adequate way by making it perceivable, operable, understandable and robust;
 |(c) making websites, including the related online applications, and mobile device-based services, including mobile applications, accessible in a consistent and adequate way by making them perceivable, operable, understandable and robust;||
 |(d) where available, support services (help desks, call centres, technical support, relay services and training services) providing information on the accessibility of the service and its compatibility with assistive technologies, in accessible modes of communication.|||
 ||||
