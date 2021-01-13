@@ -14,3 +14,5 @@
 * complex layout 
     * https://github.com/w3c/epub-specs/issues/588
     * https://github.com/w3c/epub-specs/issues/738
+* Fate of linked metadata records
+* Fate of manifest fallbacks
