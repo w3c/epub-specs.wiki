@@ -1,4 +1,4 @@
-# Background information
+# Background information for reviewers
 
 The particularity of the EPUB is its structure (see also [the overview diagram](https://www.w3.org/TR/epub-overview-33/images/epub.svg)). At first approximation an EPUB instance is a packaged Web site. The real content are in XHTML + CSS, SVG + CSS, possibly MathML, images, etc. The EPUB specification does not redefine these content specific formats, just refers to it. This also means that _most_ of the internationalization features on, say, typography, search on text, writing directions, localization of items like names or dates, etc. depend on the i18n features of those formats, and EPUB takes these granted. Because those formats are the subjects of W3C specifications with a rigorous i18n review, it is not necessary to perform those i18n reviews for the EPUB specification proper.
 
