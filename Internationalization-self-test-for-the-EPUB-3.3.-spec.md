@@ -22,7 +22,13 @@ The EPUB 3.3 specification consists of three Recommendations in preparation:
 - [EPUB 3.3 Reading Systems](https://w3c.github.io/epub-specs/epub33/rs/) specifies the conformance requirements for EPUB 3.3 reading systems, which comprise stand alone reading applications, software embedded in a reading device, but also the beahvior of a browser extension.
 - [EPUB Accessibility 1.1](https://w3c.github.io/epub-specs/epub33/a11y/) specifies the content conformance requirements for verifying the accessibility of EPUB publications. 
 
-The I18n check concerns the first two publications. In the checks below we have added two checks for all entries for the first two specifications, respectively.
+The I18n check concerns the first two publications. 
+
+Note that the EPUB 3.3 Reading System says, as part of the conformance requirement:
+
+> It MUST honor all presentation logic expressed through the Package Document [EPUB-33] (e.g., the reading order, fallback chains, page progression direction and fixed layouts).
+
+As a consequence, each check refer, primarily, to the the EPUB 3.3 specification itself; unless otherwise stated, the quote above covers for the EPUB 3.3 Reading Systems checks. 
 
 ---
 
@@ -45,6 +51,7 @@ yielding the following detailed checklist items below.
 
 This checklist for extracted from the [i18n self-review checklist](https://w3c.github.io/bp-i18n-specdev/#ghChecklist), using the outcome of the short checklist above.
 
+
 ## Language
 ### Language basics
 1. [x] <a class="self" href="#lang_basics_1">​</a>It should be possible to associate a language with any piece of natural language text that will be read by a user. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_decl">more</a>
@@ -52,8 +59,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
     **EPUB 3.3 Check:** There are two settings:
 
     1. The XML `xml:lang` attribute is used for the package document and its enclosed (XML) elements, indicating the language for the metadata items (title, publishers, etc.). See [section on shared attributes in the spec](https://w3c.github.io/epub-specs/epub33/core/#attrdef-xml-lang).
-    2. The separate [`dc:language` element](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage) specifies the _language of the publication_, which may control, for example, the user interface provided by the Reading System. This value is _not_ inherited by the content documents that must set the language locally (according to the HTML5 or SVG rules). 
-    
+    2. The separate [`dc:language` element](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage) specifies the _language of the publication_, which may control, for example, the user interface provided by the Reading System. This value is _not_ inherited by the content documents that must set the language locally (according to the HTML5 or SVG rules).     
 
 2. [x] <a class="self" href="#lang_basics_inline">​</a>Where possible, there should  be a way to label natural language changes in inline text. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_decl">more</a>
     
@@ -145,7 +151,9 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 2. [ ] <a class="self" href="#dir_inline">​</a>It must be possible to indicate base direction changes for embedded runs of inline bidirectional text for all natural language text that will be read by someone. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#dir_inline">more</a>
 
-    🔴 _It is not possible to have a bidirectional text in the, say, title of a publication at the moment. If we keep it that way, we should have a general argument on why that is so._
+    **EPUB 3.3 Check:** The content of the relevant metadata items (title, authors, etc) are defined as strings by DCMI. The content is in UNICODE, which means that [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used.
+
+    🔴 _It may be necessary to reinforce this in the RS spec alongside what the role of the `dir` attribute is. The [Publication Manifest text](https://www.w3.org/TR/pub-manifest/#value-localizable-string) could be reused._
 
 3. [x] <a class="self" href="#dir_inline">​</a>Annotating right-to-left text must require the minimum amount of effort for people who work natively with right-to-left scripts. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#dir_reasonable">more</a>
     
@@ -159,7 +167,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 ### Base direction values
 1. [ ] <a class="self" href="#bidi_values">​</a>Values for the default base direction should include left-to-right, right-to-left, and auto. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_values">more</a>
 
-    🔴 _There is no `auto` value for the `dir` attribute. There is a `default` for `page-progression-direction`._
+    🔴 _There is no `auto` value for the `dir` attribute (not sure what it would mean). There is a `default` for `page-progression-direction`._
 
 ### Handling direction in markup
 
@@ -168,6 +176,7 @@ _**The content of this section is not relevant for EPUB, insofar as the metadata
 1. [x] <a class="self" href="#bidi_whole_res">​</a>The spec should  indicate how to define a default base direction for the resource as a whole, ie. set the overall base direction. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_whole_res">more</a>
    
    **EPUB 3.3 Check:** n/a.
+
 2. [x] <a class="self" href="#bidi_res_default">​</a>The  default base direction, in the absence of other information, should be LTR. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_res_default">more</a>
 
    **EPUB 3.3 Check:** n/a.
@@ -223,7 +232,7 @@ _**The content of this section is not relevant for EPUB, insofar as the metadata
 
 ### Setting base direction for inline or substring text
 
-_**There is no mechanism to set inline directionality in the metadata elements beyond what Unicode provides and beyond what can be set for the metadata item as a whole. All relevant elements have been defined by DCMI, and this specification cannot change them by adding internal XML or HTML structures.**_
+_**There is no mechanism to set inline directionality in the metadata elements beyond what Unicode provides and beyond what can be set for the metadata item as a whole. All relevant elements have been defined by DCMI, and this specification cannot change them by adding internal XML or HTML structures. The [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used relying on the UNICODE RLM/LRM marker characters.**_
 
 1. [ ] <a class="self" href="#bidi_inline_change">​</a>It must be possible to indicate spans of inline text where the base direction changes. If markup is available, this is the preferred method. Otherwise your specification must require that Unicode control characters are recognized by the receiving application, and correctly implemented.
 
