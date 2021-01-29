@@ -212,7 +212,7 @@ _**The content of this section is not relevant for EPUB, insofar as the metadata
 
 2. [ ] <a class="self" href="#bidi_strings_heuristics">​</a>Specify that consumers of strings should use  heuristics, preferably based on the Unicode Standard first-strong algorithm, to detect the base direction of a string except where metadata is provided. <a href="https://w3c.github.io/string-meta/#best-practices-recommendations-and-gaps">more</a>
 
-    🔴 _This is related to https://github.com/w3c/epub-specs/issues/1491_
+    🔴 _This is related to https://github.com/w3c/epub-specs/issues/1494 and also to https://github.com/w3c/epub-specs/issues/1491_
 
 3. [x] <a class="self" href="#bidi_strings_default">​</a>Where possible, define a field to  indicate the default direction for all strings in a given resource or document. <a href="https://w3c.github.io/string-meta/#best-practices-recommendations-and-gaps">more</a>
 
