@@ -63,7 +63,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 2. [x] <a class="self" href="#lang_basics_inline">​</a>Where possible, there should  be a way to label natural language changes in inline text. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_decl">more</a>
     
-    **EPUB 3.3 Check:** The `xml:lang` attributes is applicable to all elements that have a textual content.
+    **EPUB 3.3 Check:** The `xml:lang` attribute is applicable to all elements that have a textual content.
 
 3. [x] <a class="self" href="#lang_basics_meta">​</a>Consider whether it is useful to express the <a href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_meta">intended linguistic audience</a> of a resource, in addition to specifying the language used for <a href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">text processing</a>. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_decl">more</a>
 
