@@ -71,7 +71,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 4. [x] <a class="self" href="#tp_lang_values">​</a>A language declaration that indicates the <a href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">text processing language</a> for a range of text must associate  a single language  value with a specific range of text. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">more</a>
 
-    **EPUB 3.3 Check:** n/a. There is no “range of text” in EPUB. (Note that individual content files _should_ define their own language, allowing for, e.g., multilingual publications; this feature may be the closest to this item’s formulation.)
+    **EPUB 3.3 Check:** this is covered by the `xml:lang` attribute (a "range" of text being a single metadata element).
 
 5. [x] <a class="self" href="#lang_attribute_xml">​</a>Use the HTML <code class="kw" translate="no">lang</code> and XML <code class="kw" translate="no">xml:lang</code> language attributes where appropriate to identify the <a href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">text processing language</a>, rather than creating a new attribute or mechanism. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#lang_attribute_xml">more</a>
 
@@ -122,7 +122,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 4. [x] <a class="self" href="#lang_mixing">​</a>If there is only one language declaration for a resource, and it has more than one language tag as a value, it must be possible to identify the default text-processing language for the resource. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#lang_tp_meta">more</a>
 
-    **EPUB 3.3 Check:** Per specification, the first `dc:language` element indicates the primary language.
+    **EPUB 3.3 Check:** n/a. The `xml:lang` attribute can only take a single value.
 
 ### Establishing the language of a content block
 1. [x] <a class="self" href="#lang_block_inherit">​</a>By default, blocks of content should inherit any text-processing language set for the resource as a whole.   <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#lang_block_inherit">more</a>
@@ -316,7 +316,10 @@ _**There is no mechanism to set inline directionality in the metadata elements b
 
 ### Working with time
 
-**Check for all:** EPUB includes a single `dc:date` element (also defined by DCMI), whose value is “_RECOMMENDED_ that the date string conform to [ISO8601], particularly the subset expressed in W3C Date and Time Formats [DateTime], as such strings are both human and machine readable”. This checks all items in this subsection.
+**Check for all:** EPUB includes the `dc:date` and `dcterms:modified` elements (also defined by DCMI). The value of:
+
+- `dc:date` is “_RECOMMENDED_ that the date string conform to [ISO8601], particularly the subset expressed in W3C Date and Time Formats [DateTime], as such strings are both human and machine readable” (see the [specification](https://w3c.github.io/epub-specs/epub33/core/#sec-metadata-last-modified)).
+- `dcterms:modified` “MUST be an [XMLSCHEMA-2] dateTime conformant date of the form: CCYY-MM-DDThh:mm:ssZ” (see the [specification](https://w3c.github.io/epub-specs/epub33/core/#sec-metadata-last-modified)).
 
 1. [x] <a class="self" href="#loc_time_preCE">​</a>When defining calendar and date systems, be sure to allow for dates prior to the common era, or at least define handling of dates outside the most common range.
 1. [x] <a class="self" href="#loc_time_utc">​</a>When defining time or date data types, ensure that the time zone or relationship to UTC is always defined.
