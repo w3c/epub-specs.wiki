@@ -59,7 +59,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
     **EPUB 3.3 Check:** There are two settings:
 
     1. The XML `xml:lang` attribute is used for the package document and its enclosed (XML) elements, indicating the language for the metadata items (title, publishers, etc.). See [section on shared attributes in the spec](https://w3c.github.io/epub-specs/epub33/core/#attrdef-xml-lang).
-    2. The separate [`dc:language` element](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage) specifies the _language of the publication_, which may control, for example, the user interface provided by the Reading System. This value is _not_ inherited by the content documents that must set the language locally (according to the HTML5 or SVG rules).     
+    2. The separate [`dc:language` element](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage) specifies the _language of the publication_, which may control the search and categorization features, but also the user interface provided by the Reading System. This value is _not_ inherited by the content documents that must set the language locally (according to the HTML5 or SVG rules).     
 
 2. [x] <a class="self" href="#lang_basics_inline">​</a>Where possible, there should  be a way to label natural language changes in inline text. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_decl">more</a>
     
