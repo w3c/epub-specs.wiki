@@ -67,7 +67,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 3. [x] <a class="self" href="#lang_basics_meta">​</a>Consider whether it is useful to express the <a href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_meta">intended linguistic audience</a> of a resource, in addition to specifying the language used for <a href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">text processing</a>. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_decl">more</a>
 
-    **EPUB 3.3 Check:** The package document includes the [`dc:language` element](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage): “specifies the language of the content of the EPUB Publication” (as opposed to the language for the metadata entries). This element is _REQUIRED_ in the package document.
+    **EPUB 3.3 Check:** The package document includes the [`dc:language` element](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage): “specifies the language of the content of the EPUB Publication” (as opposed to the language for the metadata entries). This element is _REQUIRED_ in the package document. Note that the package document may contain [several `dc:language` elements](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage); this is used, e.g., for multi-language publications.
 
 4. [x] <a class="self" href="#tp_lang_values">​</a>A language declaration that indicates the <a href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">text processing language</a> for a range of text must associate  a single language  value with a specific range of text. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">more</a>
 
@@ -79,7 +79,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 6. [x] <a class="self" href="#metadata_lang_values">​</a>It should be possible to associate a  metadata-type language declaration (which indicates the intended use of the resource rather than the language of a specific range of text)  with multiple language  values. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_meta">more</a>
 
-    **EPUB 3.3 Check:** The package document may [several `dc:language` elements](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage); this is used for possible multi-language publications (with the first `language` element considered to be the “primary” language).
+    **EPUB 3.3 Check:** The package document may contain [several `dc:language` elements](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage); this may be used for multi-language publications (with the first `language` element considered to be the “primary” language).
 
 7. [ ] <a class="self" href="#metadata_not_lang">​</a>Attributes that express the language of external resources should not use the HTML <code class="kw" translate="no">lang</code> and XML <code class="kw" translate="no">xml:lang</code> language attributes, but should use a different attribute when they represent metadata (which indicates the intended use of the resource rather than the language of a specific range of text). <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_meta">more</a>
 
