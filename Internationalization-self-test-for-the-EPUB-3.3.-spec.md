@@ -81,9 +81,9 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
     **EPUB 3.3 Check:** The package document may contain [several `dc:language` elements](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage); this may be used for multi-language publications (with the first `language` element considered to be the “primary” language).
 
-7. [ ] <a class="self" href="#metadata_not_lang">​</a>Attributes that express the language of external resources should not use the HTML <code class="kw" translate="no">lang</code> and XML <code class="kw" translate="no">xml:lang</code> language attributes, but should use a different attribute when they represent metadata (which indicates the intended use of the resource rather than the language of a specific range of text). <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_meta">more</a>
-
-    🔴 _This is issue https://github.com/w3c/epub-specs/issues/1488_ 
+7. [x] <a class="self" href="#metadata_not_lang">​</a>Attributes that express the language of external resources should not use the HTML <code class="kw" translate="no">lang</code> and XML <code class="kw" translate="no">xml:lang</code> language attributes, but should use a different attribute when they represent metadata (which indicates the intended use of the resource rather than the language of a specific range of text). <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_meta">more</a>
+ 
+    **EPUB 3.3 Check:** See [specification of the `link` element](https://w3c.github.io/epub-specs/epub33/core/#sec-link-elem)
 
 #### Defining language values
 1. [X] <a class="self" href="#lang_use_bcp47">​</a>Values for language declarations must use BCP 47. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_values">more</a>
@@ -91,17 +91,20 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
     **EPUB 3.3 Check:** The value of `xml:lang` is defined by the relevant section of the [XML ](https://www.w3.org/TR/2008/REC-xml-20081126/#sec-lang-tag) specification (referring to BCP47). The value of the [`dc:language`](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage) element is defined by BCP47 by DCMI.
 
 2. [X] <a class="self" href="#lang_bcp_not_rfc">​</a>Refer to BCP 47, not to RFC 5646. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_values">more</a>
-3. [ ] <a class="self" href="#lang_values_specificity">​</a>Be specific about what level of conformance you expect for language tags: BCP 47 defines two levels of conformance, "valid" and "well-formed".
+
+    **EPUB 3.3 Check:** BCP47 is used.
+
+3. [x] <a class="self" href="#lang_values_specificity">​</a>Be specific about what level of conformance you expect for language tags: BCP 47 defines two levels of conformance, "valid" and "well-formed".
    
-    🔴 _This is https://github.com/w3c/epub-specs/issues/1325_
+    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47.
 
-4. [ ] <a class="self" href="#lang_checking_well_formed">​</a>Specifications may require implementations to check if language tags are "valid", but in most circumstances should only require that the language tags be "well-formed".
+4. [x] <a class="self" href="#lang_checking_well_formed">​</a>Specifications may require implementations to check if language tags are "valid", but in most circumstances should only require that the language tags be "well-formed".
 
-    🔴 _This is https://github.com/w3c/epub-specs/issues/1325_
+    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47.
 
 5. [ ] <a class="self" href="#lang_values_valid">​</a>Specifications should require content and content authors to use "valid" language tags.
 
-    🔴 _This is https://github.com/w3c/epub-specs/issues/1325_
+    🔴 _Currently this is not explicit in the text..._
 
 6. [x] <a class="self" href="#lang_matching_bcp">​</a>Reference BCP47 for language tag matching.
    
@@ -136,11 +139,9 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 ### Establishing the language of inline runs
 1. [ ] <a class="self" href="#lang_inline_spans">​</a>It should be possible to indicate language for spans of inline text where the language changes. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#lang_inline_spans">more</a>
 
-    🔴 _As far as I see, this is not possible. Ie, it is not possible to indicate that **part** of the a title is in a different language than what is indicated in `xml:lang`._
+    **EPUB 3.3 Check:** The content of the relevant metadata items (title, authors, etc) are defined as strings by DCMI. The content is in UNICODE, which means that [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used, but no internal structure can be defined.
 
 ## Text direction
-
-🔴 _See also issues https://github.com/w3c/epub-specs/issues/1482 and https://github.com/w3c/epub-specs/issues/1483._
 
 ### Basic requirements
 1. [x] <a class="self" href="#dir_paragraphs">​</a>It must be possible to indicate base direction for each individual paragraph-level item of natural language text that will be read by someone. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#dir_paragraphs">more</a>
@@ -151,23 +152,22 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 2. [ ] <a class="self" href="#dir_inline">​</a>It must be possible to indicate base direction changes for embedded runs of inline bidirectional text for all natural language text that will be read by someone. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#dir_inline">more</a>
 
-    **EPUB 3.3 Check:** The content of the relevant metadata items (title, authors, etc) are defined as strings by DCMI. The content is in UNICODE, which means that [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used.
-
-    🔴 _See also https://github.com/w3c/epub-specs/issues/1489._
+    **EPUB 3.3 Check:** The content of the relevant metadata items (title, authors, etc) are defined as strings by DCMI. The content is in UNICODE, which means that [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used, but no internal structure can be defined.
 
 3. [x] <a class="self" href="#dir_inline">​</a>Annotating right-to-left text must require the minimum amount of effort for people who work natively with right-to-left scripts. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#dir_reasonable">more</a>
     
     **EPUB 3.3 Check:** n/a. EPUB does not define annotation behavior.
 
 ### Background information
-1. [ ] <a class="self" href="#bidi_lang">​</a>Do not assume that direction can be determined from language information. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_lang">more</a>
-
-    🔴 _See issue https://github.com/w3c/epub-specs/issues/1490_ 
+1. [x] <a class="self" href="#bidi_lang">​</a>Do not assume that direction can be determined from language information. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_lang">more</a>
+   
+   **EPUB 3.3 Check:** this is covered by the [definition of the `dir` attribute](https://w3c.github.io/epub-specs/epub33/core/#attrdef-dir)  
+   **EPUB 3.3. Reading Systems Check:** this is covered by the [`dir` attribute processing](https://w3c.github.io/epub-specs/epub33/rs/#dir)
 
 ### Base direction values
-1. [ ] <a class="self" href="#bidi_values">​</a>Values for the default base direction should include left-to-right, right-to-left, and auto. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_values">more</a>
+1. [x] <a class="self" href="#bidi_values">​</a>Values for the default base direction should include left-to-right, right-to-left, and auto. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_values">more</a>
 
-    🔴 _See https://github.com/w3c/epub-specs/issues/1491_
+   **EPUB 3.3 Check:** this is covered by the [definition of the `dir` attribute](https://w3c.github.io/epub-specs/epub33/core/#sec-shared-attrs)  
 
 ### Handling direction in markup
 
@@ -210,9 +210,10 @@ _**The content of this section is not relevant for EPUB, insofar as the metadata
 
     **EPUB 3.3 Check:** This is the role of the `dir` attribute.
 
-2. [ ] <a class="self" href="#bidi_strings_heuristics">​</a>Specify that consumers of strings should use  heuristics, preferably based on the Unicode Standard first-strong algorithm, to detect the base direction of a string except where metadata is provided. <a href="https://w3c.github.io/string-meta/#best-practices-recommendations-and-gaps">more</a>
+2. [X] <a class="self" href="#bidi_strings_heuristics">​</a>Specify that consumers of strings should use  heuristics, preferably based on the Unicode Standard first-strong algorithm, to detect the base direction of a string except where metadata is provided. <a href="https://w3c.github.io/string-meta/#best-practices-recommendations-and-gaps">more</a>
 
-    🔴 _This is related to https://github.com/w3c/epub-specs/issues/1494 and also to https://github.com/w3c/epub-specs/issues/1491_
+    **EPUB 3.3 Check:** covered by the [`dir` attribute specification](https://w3c.github.io/epub-specs/epub33/core/#attrdef-dir)  
+    **EPUB 3.3 Reading System Check:** covered by the [`dir` attribute behavior](https://w3c.github.io/epub-specs/epub33/rs/#dir)
 
 3. [x] <a class="self" href="#bidi_strings_default">​</a>Where possible, define a field to  indicate the default direction for all strings in a given resource or document. <a href="https://w3c.github.io/string-meta/#best-practices-recommendations-and-gaps">more</a>
 
@@ -234,31 +235,34 @@ _**The content of this section is not relevant for EPUB, insofar as the metadata
 
 _**There is no mechanism to set inline directionality in the metadata elements beyond what Unicode provides and beyond what can be set for the metadata item as a whole. All relevant elements have been defined by DCMI, and this specification cannot change them by adding internal XML or HTML structures. The [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used relying on the UNICODE RLM/LRM marker characters.**_
 
-1. [ ] <a class="self" href="#bidi_inline_change">​</a>It must be possible to indicate spans of inline text where the base direction changes. If markup is available, this is the preferred method. Otherwise your specification must require that Unicode control characters are recognized by the receiving application, and correctly implemented.
+1. [x] <a class="self" href="#bidi_inline_change">​</a>It must be possible to indicate spans of inline text where the base direction changes. If markup is available, this is the preferred method. Otherwise your specification must require that Unicode control characters are recognized by the receiving application, and correctly implemented.
 
-    🔴 _See https://github.com/w3c/epub-specs/issues/1489_
+    **EPUB 3.3 Check:** The reference is to the core BIDI, which covers this  
+    **EPUB 3.3 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub33/rs/#dir) specifies this.
 
-3. [x] <a class="self" href="#bidi_inline_auto">​</a>It must be possible to also set the direction for a span to auto. This means that the base direction will be determined by examining the content itself. A typical approach here would be to set the direction based on the first strong directional character outside of any markup. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_inline_auto">more</a>
+2. [x] <a class="self" href="#bidi_inline_auto">​</a>It must be possible to also set the direction for a span to auto. This means that the base direction will be determined by examining the content itself. A typical approach here would be to set the direction based on the first strong directional character outside of any markup. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_inline_auto">more</a>
 
     **EPUB 3.3 Check:** n/a. There is no extra markup for the metadata items.
 
-4. [ ] <a class="self" href="#bidi_inline_rli">​</a>If users use Unicode bidirectional control characters, the isolating RLI/LRI/FSI with PDI characters must be supported by the application and recommended (rather than RLE/LRE with PDF) by the spec.
+3. [x] <a class="self" href="#bidi_inline_rli">​</a>If users use Unicode bidirectional control characters, the isolating RLI/LRI/FSI with PDI characters must be supported by the application and recommended (rather than RLE/LRE with PDF) by the spec.
 
-    🔴 _See https://github.com/w3c/epub-specs/issues/1489_
+    **EPUB 3.3 Check:** The reference is to the core BIDI, which covers this  
+    **EPUB 3.3 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub33/rs/#dir) specifies this.
 
-5. [ ] <a class="self" href="#bidi_inline_rlm">​</a>Use of RLM/LRM should be appropriate, and expectations of what those controls can and cannot do should be clear in the spec. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_inline_rlm">more</a>
+4. [x] <a class="self" href="#bidi_inline_rlm">​</a>Use of RLM/LRM should be appropriate, and expectations of what those controls can and cannot do should be clear in the spec. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_inline_rlm">more</a>
 
-    🔴 _See https://github.com/w3c/epub-specs/issues/1489_
+    **EPUB 3.3 Check:** The reference is to the core BIDI, which covers this  
+    **EPUB 3.3 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub33/rs/#dir) specifies this.
 
-6. [x] <a class="self" href="#bidi_inline_dedicated_attr">​</a>For markup, provide dedicated attributes for control of base direction and bidirectional overrides; do not rely on the user applying style properties to arbitrary markup to achieve bidi control.
-
-    **EPUB 3.3 Check:** This is the role of the `dir` attribute, but only on the full metadata item.
-
-7. [x] <a class="self" href="#bidi_inline_all_elems">​</a>For markup, allow bidi attributes on all inline elements in markup that contain text.
+5. [x] <a class="self" href="#bidi_inline_dedicated_attr">​</a>For markup, provide dedicated attributes for control of base direction and bidirectional overrides; do not rely on the user applying style properties to arbitrary markup to achieve bidi control.
 
     **EPUB 3.3 Check:** This is the role of the `dir` attribute, but only on the full metadata item.
 
-8. [ ] <a class="self" href="#bidi_inline_embed">​</a>For markup, provide attributes that allow the user to (a) create an embedded base direction or (b) override the bidirectional algorithm altogether; the attribute should allow the user to set the direction to LTR or RTL or the aforementioned Auto in either of these two scenarios.
+6. [x] <a class="self" href="#bidi_inline_all_elems">​</a>For markup, allow bidi attributes on all inline elements in markup that contain text.
+
+    **EPUB 3.3 Check:** This is the role of the `dir` attribute, but only on the full metadata item.
+
+7. [ ] <a class="self" href="#bidi_inline_embed">​</a>For markup, provide attributes that allow the user to (a) create an embedded base direction or (b) override the bidirectional algorithm altogether; the attribute should allow the user to set the direction to LTR or RTL or the aforementioned Auto in either of these two scenarios.
 
     **EPUB 3.3 Check:**  This is the role of the `dir` attribute, but only on the full metadata item.
 
@@ -307,12 +311,15 @@ _**There is no mechanism to set inline directionality in the metadata elements b
 
 2. [ ] <a class="self" href="#plain_span">​</a>Provide a span-like element that can be used for any text content to apply information needed for internationalization. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#plain_span">more</a>
 
-    🔴 _See https://github.com/w3c/epub-specs/issues/1493_
+    **EPUB 3.3 Check:** All textual content metadata are defined by DCMI, and EPUB cannot add extra internal structure.
 
 
 ## Locales, date and time values, and locally affected formats
 ### Working with locale-affected values
-1. [ ] <a class="self" href="#loc_neutral_neutral">​</a>When definining data formats, use locale-neutral serialization forms.
+
+1. [x] <a class="self" href="#loc_neutral_neutral">​</a>When definining data formats, use locale-neutral serialization forms.
+
+    **EPUB 3.3 Check:** n/a.
 
 ### Working with time
 
@@ -396,6 +403,3 @@ These all relate to the `dc:creator` and `dc:contributor` elements, as defined b
 19. [x] <a class="self" href="#loc_names_latin_native">​</a>You may want to store the name in both Latin and native scripts, in which case you probably need to ask the user to submit their name in both native script and Latin-only form, as separate items.  <a href="https://www.w3.org/International/questions/qa-personal-names#encoding">more</a>
 
     **EPUB 3.3 Check:** n/a
-    
-
-
