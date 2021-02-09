@@ -102,9 +102,9 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
     **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47.
 
-5. [ ] <a class="self" href="#lang_values_valid">​</a>Specifications should require content and content authors to use "valid" language tags.
+5. [x] <a class="self" href="#lang_values_valid">​</a>Specifications should require content and content authors to use "valid" language tags.
 
-    🔴 _Currently this is not explicit in the text..._
+    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47.
 
 6. [x] <a class="self" href="#lang_matching_bcp">​</a>Reference BCP47 for language tag matching.
    
