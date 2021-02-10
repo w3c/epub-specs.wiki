@@ -28,7 +28,7 @@ Note that the EPUB 3.3 Reading System says, as part of the conformance requireme
 
 > It MUST honor all presentation logic expressed through the Package Document [EPUB-33] (e.g., the reading order, fallback chains, page progression direction and fixed layouts).
 
-As a consequence, each check refer, primarily, to the the EPUB 3.3 specification itself; unless otherwise stated, the quote above covers for the EPUB 3.3 Reading Systems checks. 
+As a consequence, each check refer, primarily, to the the EPUB 3.3 specification itself; unless otherwise stated, the quote above covers for the EPUB 3.3 Reading Systems checks as well. 
 
 ---
 
@@ -58,24 +58,24 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
     
     **EPUB 3.3 Check:** There are two settings:
 
-    1. The XML `xml:lang` attribute is used for the package document and its enclosed (XML) elements, indicating the language for the metadata items (title, publishers, etc.). See [section on shared attributes in the spec](https://w3c.github.io/epub-specs/epub33/core/#attrdef-xml-lang).
+    1. The XML `xml:lang` attribute is used for the package document and its enclosed (XML) elements, indicating the language for the metadata items (title, publishers, etc.). See [section on shared attributes in the spec](https://w3c.github.io/epub-specs/epub33/core/#attrdef-xml-lang). For those, the [`xml:lang` specification](https://www.w3.org/TR/REC-xml/#sec-lang-tag) applies.
     2. The separate [`dc:language` element](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage) specifies the _language of the publication_, which may control the search and categorization features, but also the user interface provided by the Reading System. This value is _not_ inherited by the content documents that must set the language locally (according to the HTML5 or SVG rules).     
 
 2. [x] <a class="self" href="#lang_basics_inline">​</a>Where possible, there should  be a way to label natural language changes in inline text. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_decl">more</a>
     
-    **EPUB 3.3 Check:** The `xml:lang` attribute is applicable to all elements that have a textual content.
+    **EPUB 3.3 Check:** The `xml:lang` attribute is applicable to all metadata elements that have a textual content.
 
 3. [x] <a class="self" href="#lang_basics_meta">​</a>Consider whether it is useful to express the <a href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_meta">intended linguistic audience</a> of a resource, in addition to specifying the language used for <a href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">text processing</a>. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_decl">more</a>
 
     **EPUB 3.3 Check:** The package document includes the [`dc:language` element](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage): “specifies the language of the content of the EPUB Publication” (as opposed to the language for the metadata entries). This element is _REQUIRED_ in the package document. Note that the package document may contain [several `dc:language` elements](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage); this is used, e.g., for multi-language publications.
 
-4. [x] <a class="self" href="#tp_lang_values">​</a>A language declaration that indicates the <a href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">text processing language</a> for a range of text must associate  a single language  value with a specific range of text. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">more</a>
+4. [x] <a class="self" href="#tp_lang_values">​</a>A language declaration that indicates the <a href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">text processing language</a> for a range of text must associate a single language value with a specific range of text. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">more</a>
 
-    **EPUB 3.3 Check:** this is covered by the `xml:lang` attribute (a "range" of text being a single metadata element).
+    **EPUB 3.3 Check:** this is covered by the `xml:lang` attribute (a "range" of text being a single metadata element in this context).
 
 5. [x] <a class="self" href="#lang_attribute_xml">​</a>Use the HTML <code class="kw" translate="no">lang</code> and XML <code class="kw" translate="no">xml:lang</code> language attributes where appropriate to identify the <a href="https://w3c.github.io/bp-i18n-specdev/#sec_text_processing_lang">text processing language</a>, rather than creating a new attribute or mechanism. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#lang_attribute_xml">more</a>
 
-    **EPUB 3.3 Check:** `xml:lang` is used.
+    **EPUB 3.3 Check:** `xml:lang` is used when appropriate.
 
 6. [x] <a class="self" href="#metadata_lang_values">​</a>It should be possible to associate a  metadata-type language declaration (which indicates the intended use of the resource rather than the language of a specific range of text)  with multiple language  values. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_meta">more</a>
 
@@ -83,12 +83,12 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 7. [x] <a class="self" href="#metadata_not_lang">​</a>Attributes that express the language of external resources should not use the HTML <code class="kw" translate="no">lang</code> and XML <code class="kw" translate="no">xml:lang</code> language attributes, but should use a different attribute when they represent metadata (which indicates the intended use of the resource rather than the language of a specific range of text). <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_meta">more</a>
  
-    **EPUB 3.3 Check:** See [specification of the `link` element](https://w3c.github.io/epub-specs/epub33/core/#sec-link-elem)
+    **EPUB 3.3 Check:** See [specification of the `link` element](https://w3c.github.io/epub-specs/epub33/core/#sec-link-elem) which introduces the `hreflang` attribute when linking from the package document.
 
 #### Defining language values
 1. [X] <a class="self" href="#lang_use_bcp47">​</a>Values for language declarations must use BCP 47. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_values">more</a>
 
-    **EPUB 3.3 Check:** The value of `xml:lang` is defined by the relevant section of the [XML ](https://www.w3.org/TR/2008/REC-xml-20081126/#sec-lang-tag) specification (referring to BCP47). The value of the [`dc:language`](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage) element is defined by BCP47 by DCMI.
+    **EPUB 3.3 Check:** The value of `xml:lang` is defined by the relevant section of the [XML ](https://www.w3.org/TR/2008/REC-xml-20081126/#sec-lang-tag) specification (referring to BCP47). The value of the [`dc:language`](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage) element is defined to be BCP47 by DCMI.
 
 2. [X] <a class="self" href="#lang_bcp_not_rfc">​</a>Refer to BCP 47, not to RFC 5646. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#sec_lang_values">more</a>
 
@@ -96,15 +96,17 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 3. [x] <a class="self" href="#lang_values_specificity">​</a>Be specific about what level of conformance you expect for language tags: BCP 47 defines two levels of conformance, "valid" and "well-formed".
    
-    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47.
+    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47 by DCMI; this is [reinforced in the EPUB specification](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage).  _**See [PR 1510](https://github.com/w3c/epub-specs/pull/1510)**_
+    _**See [issue 1508](https://github.com/w3c/epub-specs/issues/1508)**_
 
 4. [x] <a class="self" href="#lang_checking_well_formed">​</a>Specifications may require implementations to check if language tags are "valid", but in most circumstances should only require that the language tags be "well-formed".
 
-    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47.
+    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47 by DCMI; this is [reinforced in the EPUB specification](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage).  _**See [PR 1510](https://github.com/w3c/epub-specs/pull/1510)**_
+    **EPUB 3.3. Reading System Check:** _**See [issue 1508](https://github.com/w3c/epub-specs/issues/1508)**_
 
-5. [x] <a class="self" href="#lang_values_valid">​</a>Specifications should require content and content authors to use "valid" language tags.
+5. [ ] <a class="self" href="#lang_values_valid">​</a>Specifications should require content and content authors to use "valid" language tags.
 
-    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47.
+    **(Negative) EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47 by DCMI; this is [reinforced in the EPUB specification](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage). There is no requirement to use "valid" language. _**See [issue 1509](https://github.com/w3c/epub-specs/issues/1509)**_
 
 6. [x] <a class="self" href="#lang_matching_bcp">​</a>Reference BCP47 for language tag matching.
    
@@ -121,11 +123,11 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 3. [X] <a class="self" href="#lang_tp_meta">​</a>Consider whether it is necessary to have separate declarations to indicate the text-processing language versus metadata about the expected use of the resource. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#lang_tp_meta">more</a>
 
-    **EPUB 3.3 Check:** This is what the separation between the usage of the `xml:lang` attribute and the `dc:language` tag does.
+    **EPUB 3.3 Check:** This is what the separation among the usage of the `xml:lang` attribute, the `dc:language` tag, and the language setting in the separate content documents.
 
 4. [x] <a class="self" href="#lang_mixing">​</a>If there is only one language declaration for a resource, and it has more than one language tag as a value, it must be possible to identify the default text-processing language for the resource. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#lang_tp_meta">more</a>
 
-    **EPUB 3.3 Check:** n/a. The `xml:lang` attribute can only take a single value.
+    **EPUB 3.3 Check:** n/a. The `xml:lang` attribute can only take a single value. For `dc:language`, in case several values are used, the first one is considered to be the "main". (See [spec text](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage))
 
 ### Establishing the language of a content block
 1. [x] <a class="self" href="#lang_block_inherit">​</a>By default, blocks of content should inherit any text-processing language set for the resource as a whole.   <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#lang_block_inherit">more</a>
@@ -139,7 +141,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 ### Establishing the language of inline runs
 1. [ ] <a class="self" href="#lang_inline_spans">​</a>It should be possible to indicate language for spans of inline text where the language changes. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#lang_inline_spans">more</a>
 
-    **EPUB 3.3 Check:** The content of the relevant metadata items (title, authors, etc) are defined as strings by DCMI. The content is in UNICODE, which means that [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used, but no internal structure can be defined.
+    **EPUB 3.3 Check (Negative):** The content of the relevant metadata items (title, authors, etc) are defined as strings by DCMI. The content is in UNICODE, which means that [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used, but no internal structure can be defined.
 
 ## Text direction
 
@@ -147,16 +149,16 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 1. [x] <a class="self" href="#dir_paragraphs">​</a>It must be possible to indicate base direction for each individual paragraph-level item of natural language text that will be read by someone. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#dir_paragraphs">more</a>
 
     **EPUB 3.3 Check:** 
-    1. The top level element in the package document, as well as the elements with a text content, can use the [`dir` attribute](https://w3c.github.io/epub-specs/epub33/core/#attrdef-dir), with possible values of `ltr` or `rtl`.
+    1. The top level element in the package document, as well as the elements with a text content, can use the [`dir` attribute](https://w3c.github.io/epub-specs/epub33/core/#attrdef-dir), with possible values of `ltr`, `rtl`, or `auto`.
     2. The [`spine` element](https://w3c.github.io/epub-specs/epub33/core/#sec-spine-elem), that lists the reading order of the content, has the optional [`page-progression-direction`](https://w3c.github.io/epub-specs/epub33/core/#attrdef-spine-page-progression-direction) attribute that sets the direction on the publication level (e.g., for the placement of the table of content by the Reading System or any other user interface feature).
 
 2. [ ] <a class="self" href="#dir_inline">​</a>It must be possible to indicate base direction changes for embedded runs of inline bidirectional text for all natural language text that will be read by someone. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#dir_inline">more</a>
 
-    **EPUB 3.3 Check:** The content of the relevant metadata items (title, authors, etc) are defined as strings by DCMI. The content is in UNICODE, which means that [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used, but no internal structure can be defined.
+    **EPUB 3.3 Check (Negative):** The content of the relevant metadata items (title, authors, etc) are defined as strings by DCMI. The content is in UNICODE, which means that [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used, but no internal structure can be defined.
 
 3. [x] <a class="self" href="#dir_inline">​</a>Annotating right-to-left text must require the minimum amount of effort for people who work natively with right-to-left scripts. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#dir_reasonable">more</a>
     
-    **EPUB 3.3 Check:** n/a. EPUB does not define annotation behavior.
+    **EPUB 3.3 Check:** n/a. EPUB does not define any annotation behavior.
 
 ### Background information
 1. [x] <a class="self" href="#bidi_lang">​</a>Do not assume that direction can be determined from language information. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_lang">more</a>
@@ -262,7 +264,7 @@ _**There is no mechanism to set inline directionality in the metadata elements b
 
     **EPUB 3.3 Check:** This is the role of the `dir` attribute, but only on the full metadata item.
 
-7. [ ] <a class="self" href="#bidi_inline_embed">​</a>For markup, provide attributes that allow the user to (a) create an embedded base direction or (b) override the bidirectional algorithm altogether; the attribute should allow the user to set the direction to LTR or RTL or the aforementioned Auto in either of these two scenarios.
+7. [x] <a class="self" href="#bidi_inline_embed">​</a>For markup, provide attributes that allow the user to (a) create an embedded base direction or (b) override the bidirectional algorithm altogether; the attribute should allow the user to set the direction to LTR or RTL or the aforementioned Auto in either of these two scenarios.
 
     **EPUB 3.3 Check:**  This is the role of the `dir` attribute, but only on the full metadata item.
 
@@ -289,7 +291,7 @@ _**There is no mechanism to set inline directionality in the metadata elements b
 ### Defining elements and attributes
 1. [x] <a class="self" href="#markup_attributes">​</a>Do not define attribute values that will contain user readable content. Use elements for such content.  <a href="https://www.w3.org/TR/xml-i18n-bp/#DevAttributes">more</a>
 
-    **EPUB 3.3 Check:** not done.
+    **EPUB 3.3 Check:** not such attribute is defined.
 
 2. [x] <a class="self" href="#markup_attributes_fallback">​</a>If you do define attribute values containing user readable content, provide a means to indicate directional and language information for that text separately from the text contained in the element.
 
@@ -307,12 +309,11 @@ _**There is no mechanism to set inline directionality in the metadata elements b
 ### Working with plain text
 1. [x] <a class="self" href="#plain_avoid">​</a>Avoid natural language text in elements that only allow for plain text and in attribute values.
 
-    **EPUB 3.3 Check:** this is followed
+    **EPUB 3.3 Check:** this approach is followed in the spec.
 
 2. [ ] <a class="self" href="#plain_span">​</a>Provide a span-like element that can be used for any text content to apply information needed for internationalization. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#plain_span">more</a>
 
-    **EPUB 3.3 Check:** All textual content metadata are defined by DCMI, and EPUB cannot add extra internal structure.
-
+    **EPUB 3.3 Check (Negative):** All textual content metadata are defined by DCMI, and EPUB cannot add extra internal structure.
 
 ## Locales, date and time values, and locally affected formats
 ### Working with locale-affected values
@@ -325,8 +326,8 @@ _**There is no mechanism to set inline directionality in the metadata elements b
 
 **Check for all:** EPUB includes the `dc:date` and `dcterms:modified` elements (also defined by DCMI). The value of:
 
-- `dc:date` is “_RECOMMENDED_ that the date string conform to [ISO8601], particularly the subset expressed in W3C Date and Time Formats [DateTime], as such strings are both human and machine readable” (see the [specification](https://w3c.github.io/epub-specs/epub33/core/#sec-metadata-last-modified)).
-- `dcterms:modified` “MUST be an [XMLSCHEMA-2] dateTime conformant date of the form: CCYY-MM-DDThh:mm:ssZ” (see the [specification](https://w3c.github.io/epub-specs/epub33/core/#sec-metadata-last-modified)).
+- `dc:date` is “_RECOMMENDED_ that the date string conform to [ISO8601], particularly the subset expressed in W3C Date and Time Formats [DateTime], as such strings are both human and machine readable” (see the [DCMI specification](https://w3c.github.io/epub-specs/epub33/core/#sec-metadata-last-modified)).
+- `dcterms:modified` “MUST be an [XMLSCHEMA-2] dateTime conformant date of the form: CCYY-MM-DDThh:mm:ssZ” (see the [DCMI specification](https://w3c.github.io/epub-specs/epub33/core/#sec-metadata-last-modified)).
 
 1. [x] <a class="self" href="#loc_time_preCE">​</a>When defining calendar and date systems, be sure to allow for dates prior to the common era, or at least define handling of dates outside the most common range.
 1. [x] <a class="self" href="#loc_time_utc">​</a>When defining time or date data types, ensure that the time zone or relationship to UTC is always defined.
@@ -350,56 +351,56 @@ These all relate to the `dc:creator` and `dc:contributor` elements, as defined b
 
 3. [X] <a class="self" href="#loc_names_limits">​</a>Avoid placing limits on the length of names, or if you do, make allowance for long strings.  <a href="https://www.w3.org/International/questions/qa-personal-names#singlefield">more</a>
 
-    **EPUB 3.3 Check:** There is no limit
+    **EPUB 3.3 Check:** There is no limit.
 
 5. [X] <a class="self" href="#loc_names_first_last">​</a>Try to avoid using the labels 'first name' and 'last name' in non-localized contexts.  <a href="https://www.w3.org/International/questions/qa-personal-names#splitting">more</a>
    
-    **EPUB 3.3 Check:** No such labels are used
+    **EPUB 3.3 Check:** No such labels are used.
 
 6. [X] <a class="self" href="#loc_names_extra_fields">​</a>Consider whether it would make sense to have one or more extra fields, in addition to the full name field, where users can provide part(s) of their name that you need to use for a specific purpose.  <a href="https://www.w3.org/International/questions/qa-personal-names#splitting">more</a>
 
-    **EPUB 3.3 Check:** This is provided by the [`refines` mechanism](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dccreator) combined with the [`role` property](https://w3c.github.io/epub-specs/epub33/core/#role)
+    **EPUB 3.3 Check:** This is provided by the [`refines` mechanism](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dccreator) combined with the [`role` property](https://w3c.github.io/epub-specs/epub33/core/#role).
 
 8. [X] <a class="self" href="#loc_names_how_contact">​</a>Allow for users to be asked separately how they would like you be addressed when someone contacts them.  <a href="https://www.w3.org/International/questions/qa-personal-names#splitting">more</a>
 
-    **EPUB 3.3 Check:** n/a
+    **EPUB 3.3 Check:** n/a.
 
 10. [x] <a class="self" href="#loc_names_relevant_info">​</a>If parts of a person's name are captured separately, ensure that the separate items can capture all relevant information.  <a href="https://www.w3.org/International/questions/qa-personal-names#splitting">more</a>
 
-    **EPUB 3.3 Check:** n/a
+    **EPUB 3.3 Check:** n/a.
     
 11. [x] <a class="self" href="#loc_names_algorithms">​</a>Be careful about assumptions built into algorithms that pull out the parts of a name automatically.  <a href="https://www.w3.org/International/questions/qa-personal-names#splitting">more</a>
 
-    **EPUB 3.3 Check:** n/a
+    **EPUB 3.3 Check:** n/a.
     
 12. [x] <a class="self" href="#loc_names_initials">​</a>Don't assume that a single letter name is an initial.  <a href="https://www.w3.org/International/questions/qa-personal-names#splitting">more</a>
 
-    **EPUB 3.3 Check:** n/a
+    **EPUB 3.3 Check:** n/a.
     
 13. [x] <a class="self" href="#loc_names_famname_reqd">​</a>Don't require that people supply a family name.  <a href="https://www.w3.org/International/questions/qa-personal-names#splitting">more</a>
 
-    **EPUB 3.3 Check:** n/a
+    **EPUB 3.3 Check:** n/a.
     
 14. [x] <a class="self" href="#loc_names_punctuation">​</a>Don't forget to allow people to use punctuation such as hyphens, apostrophes, etc. in names.  <a href="https://www.w3.org/International/questions/qa-personal-names#otherthings">more</a>
 
-    **EPUB 3.3 Check:** n/a
+    **EPUB 3.3 Check:** n/a.
     
 15. [x] <a class="self" href="#loc_names_uppercase">​</a>Don't require names to be entered all in upper case.  <a href="https://www.w3.org/International/questions/qa-personal-names#otherthings">more</a>
 
-    **EPUB 3.3 Check:** n/a
+    **EPUB 3.3 Check:** n/a.
     
 16. [x] <a class="self" href="#loc_names_spaces">​</a>Allow the user to enter a name with spaces.  <a href="https://www.w3.org/International/questions/qa-personal-names#otherthings">more</a>
 
-    **EPUB 3.3 Check:** n/a
+    **EPUB 3.3 Check:** n/a.
     
 17. [x] <a class="self" href="#loc_names_same_names">​</a>Don't assume that members of the same family will share the same family name.  <a href="https://www.w3.org/International/questions/qa-personal-names#otherthings">more</a>
 
-    **EPUB 3.3 Check:** n/a
+    **EPUB 3.3 Check:** n/a.
     
 18. [x] <a class="self" href="#loc_names_nee">​</a>It may be better for a form to ask for 'Previous name' rather than 'Maiden name' or 'née'.  <a href="https://www.w3.org/International/questions/qa-personal-names#otherthings">more</a>
 
-    **EPUB 3.3 Check:** n/a
+    **EPUB 3.3 Check:** n/a.
     
 19. [x] <a class="self" href="#loc_names_latin_native">​</a>You may want to store the name in both Latin and native scripts, in which case you probably need to ask the user to submit their name in both native script and Latin-only form, as separate items.  <a href="https://www.w3.org/International/questions/qa-personal-names#encoding">more</a>
 
-    **EPUB 3.3 Check:** n/a
+    **EPUB 3.3 Check:** n/a.
