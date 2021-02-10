@@ -106,7 +106,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 5. [ ] <a class="self" href="#lang_values_valid">​</a>Specifications should require content and content authors to use "valid" language tags.
 
-    **(Negative) EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47 by DCMI; this is [reinforced in the EPUB specification](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage). There is no requirement to use "valid" language. _**See [issue 1509](https://github.com/w3c/epub-specs/issues/1509)**_
+    **EPUB 3.3 Check (Negative):** `dc:language` is specified to be well-formed per BCP47 by DCMI; this is [reinforced in the EPUB specification](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage). There is no requirement to use "valid" language. _**See [issue 1509](https://github.com/w3c/epub-specs/issues/1509)**_
 
 6. [x] <a class="self" href="#lang_matching_bcp">​</a>Reference BCP47 for language tag matching.
    
@@ -173,7 +173,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 ### Handling direction in markup
 
-_**The content of this section is not relevant for EPUB, insofar as the metadata in a package document is only a collection of strings, no markup is defined.**_
+_The content of this section is not relevant for EPUB, insofar as the metadata in a package document is only a collection of strings, no markup is defined._
 
 1. [x] <a class="self" href="#bidi_whole_res">​</a>The spec should  indicate how to define a default base direction for the resource as a whole, ie. set the overall base direction. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_whole_res">more</a>
    
@@ -235,7 +235,7 @@ _**The content of this section is not relevant for EPUB, insofar as the metadata
 
 ### Setting base direction for inline or substring text
 
-_**There is no mechanism to set inline directionality in the metadata elements beyond what Unicode provides and beyond what can be set for the metadata item as a whole. All relevant elements have been defined by DCMI, and this specification cannot change them by adding internal XML or HTML structures. The [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used relying on the UNICODE RLM/LRM marker characters.**_
+_There is no mechanism to set inline directionality in the metadata elements beyond what Unicode provides and beyond what can be set for the metadata item as a whole. All relevant elements have been defined by DCMI, and this specification cannot change them by adding internal XML or HTML structures. The [bidi](https://www.unicode.org/reports/tr9/tr9-42.html) should be used relying on the UNICODE RLM/LRM marker characters._
 
 1. [x] <a class="self" href="#bidi_inline_change">​</a>It must be possible to indicate spans of inline text where the base direction changes. If markup is available, this is the preferred method. Otherwise your specification must require that Unicode control characters are recognized by the receiving application, and correctly implemented.
 
