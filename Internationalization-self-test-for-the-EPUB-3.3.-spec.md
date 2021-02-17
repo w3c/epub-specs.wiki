@@ -96,13 +96,11 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 3. [x] <a class="self" href="#lang_values_specificity">​</a>Be specific about what level of conformance you expect for language tags: BCP 47 defines two levels of conformance, "valid" and "well-formed".
    
-    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47 by DCMI; this is [reinforced in the EPUB specification](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage).  _**See [PR 1510](https://github.com/w3c/epub-specs/pull/1510)**_
-    _**See [issue 1508](https://github.com/w3c/epub-specs/issues/1508)**_
+    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47 by DCMI; this is [reinforced in the EPUB specification](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage). The [same is done for `xml:lang`](https://w3c.github.io/epub-specs/epub33/core/#attrdef-xml-lang)
 
 4. [x] <a class="self" href="#lang_checking_well_formed">​</a>Specifications may require implementations to check if language tags are "valid", but in most circumstances should only require that the language tags be "well-formed".
 
-    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47 by DCMI; this is [reinforced in the EPUB specification](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage).  _**See [PR 1510](https://github.com/w3c/epub-specs/pull/1510)**_
-    **EPUB 3.3. Reading System Check:** _**See [issue 1508](https://github.com/w3c/epub-specs/issues/1508)**_
+    **EPUB 3.3 Check:** `dc:language` is specified to be well-formed per BCP47 by DCMI; this is [reinforced in the EPUB specification](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage). The [same is done for `xml:lang`](https://w3c.github.io/epub-specs/epub33/core/#attrdef-xml-lang)
 
 5. [ ] <a class="self" href="#lang_values_valid">​</a>Specifications should require content and content authors to use "valid" language tags.
 
