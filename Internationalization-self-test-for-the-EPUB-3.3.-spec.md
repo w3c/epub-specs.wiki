@@ -22,13 +22,13 @@ The EPUB 3.3 specification consists of three Recommendations in preparation:
 - [EPUB 3.3 Reading Systems](https://w3c.github.io/epub-specs/epub33/rs/) specifies the conformance requirements for EPUB 3.3 reading systems, which comprise stand alone reading applications, software embedded in a reading device, but also the behavior of a browser extension.
 - [EPUB Accessibility 1.1](https://w3c.github.io/epub-specs/epub33/a11y/) specifies the content conformance requirements for verifying the accessibility of EPUB publications. 
 
-The I18n check concerns the first two publications. 
-
 Note that the EPUB 3.3 Reading System says, as part of the conformance requirements:
 
 > It MUST honor all presentation logic expressed through the Package Document [EPUB-33] (e.g., the reading order, fallback chains, page progression direction and fixed layouts).
 
-As a consequence, each check refer, primarily, to the the EPUB 3.3 specification itself; unless otherwise stated, the quote above covers for the EPUB 3.3 Reading Systems checks as well. 
+As for the EPUB Accessibility 1.1 document, it concentrates on accessibility requirements for EPUB Publications; in some sense, its relation to the other specification is a bit like the relationship of the WCAG Recommendations to HTML. 
+
+As a consequence, each check refer, primarily, to the the EPUB 3.3 specification itself; unless otherwise stated, the quote above covers the EPUB 3.3 Reading Systems and the EPUB Accessibility 1.1 documents’ checks as well. 
 
 ---
 
@@ -104,7 +104,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 5. [ ] <a class="self" href="#lang_values_valid">​</a>Specifications should require content and content authors to use "valid" language tags.
 
-    **EPUB 3.3 Check (Negative):** `dc:language` is specified to be well-formed per BCP47 by DCMI; this is [reinforced in the EPUB specification](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage). There is no requirement to use "valid" language. _**See [issue 1509](https://github.com/w3c/epub-specs/issues/1509)**_
+    **EPUB 3.3 Check (Negative):** `dc:language` is specified to be well-formed per BCP47 by DCMI; this is [reinforced in the EPUB specification](https://w3c.github.io/epub-specs/epub33/core/#sec-opf-dclanguage). There is no requirement to use "valid" language. See also [issue 1509](https://github.com/w3c/epub-specs/issues/1509) that details the reasons (mosly on the role of `epubcheck`).
 
 6. [x] <a class="self" href="#lang_matching_bcp">​</a>Reference BCP47 for language tag matching.
    
@@ -265,7 +265,6 @@ _There is no mechanism to set inline directionality in the metadata elements bey
 7. [x] <a class="self" href="#bidi_inline_embed">​</a>For markup, provide attributes that allow the user to (a) create an embedded base direction or (b) override the bidirectional algorithm altogether; the attribute should allow the user to set the direction to LTR or RTL or the aforementioned Auto in either of these two scenarios.
 
     **EPUB 3.3 Check:**  This is the role of the `dir` attribute, but only on the full metadata item.
-
 
 ## Referencing the Unicode Standard
 1. [x] <a class="self" href="#char_unicoderef_do">​</a>Since specifications in general need both a definition for their characters and the semantics associated with these characters, specifications <em class="rfc2119" title="SHOULD">SHOULD</em> include a reference to the Unicode Standard, whether or not they include a reference to ISO/IEC 10646. <a href="https://www.w3.org/TR/charmod/#C062">more</a>
