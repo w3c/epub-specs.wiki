@@ -1,4 +1,6 @@
-The following table maps the functional requirements of EU accessibility directive to the success criteria of EPUB Accessibility (which also includes WCAG 2.x)
+The up to date mapping is at: https://docs.google.com/spreadsheets/d/1JrhCkrcjl3BQKAiSqfRK0URO5gZYHy8LGVZBo_SFW8w/edit#gid=0
+
+The following table lists the functional requirements of EU accessibility directive:
 
 In the European Accessibility Act, functional requirements are listed in Annex I "ACCESSIBILITY REQUIREMENTS FOR PRODUCTS AND SERVICES", under two sections : 
 - section 3: General accessibility requirements related to all services covered by this Directive in accordance with Article 2(2)
