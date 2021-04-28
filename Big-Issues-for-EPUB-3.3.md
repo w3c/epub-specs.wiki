@@ -1,13 +1,14 @@
 * HTML Serialization
   * https://github.com/w3c/epub-specs/issues/636
-* Role of core media types. 
+* scripting 
+  * https://github.com/w3c/epub-specs/issues/716
 * Fate of `epub:type`
+* Role of core media types. 
 * ~~Fate of multiple renditions~~
 * Fate of satellite specs
 * Inline formatting in `nav` 
    * https://github.com/w3c/epub-specs/issues/1191
-* scripting 
-  * https://github.com/w3c/epub-specs/issues/716
+
 * ~~origins~~
 * remote content 
     * https://github.com/w3c/epub-specs/issues/1061
