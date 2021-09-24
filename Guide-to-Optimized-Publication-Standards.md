@@ -11,7 +11,7 @@ To request a standard be added to this list, please open a new issue in the trac
 
 Inclusion of standards in this guide does not constitute endorsement of them by the EPUB 3 Working Group or the W3C and its board or its membership.
 
-### DAISY Guidelines for Navigable Audio-Only EPUB 3 Publications
+### [DAISY Guidelines for Navigable Audio-Only EPUB 3 Publications](http://www.daisy.org/guidelines/epub/navigable-audio-only-epub3-guidelines)
 
 Provides guidelines for creating audio-only EPUB Publications using Media Overlays.
 
