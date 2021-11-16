@@ -14,3 +14,17 @@ Mixed modalities is a clumsy name for mixing fixed-layout and reflowable section
 
 ## Proposal #3 - Overlays (Captions or Metadata) 
 This third proposed method is a bit more technically complicated, and does not rely on existing EPUB features. It was proposed when looking at some of the most complicated content to make accessible, image-reliant formats like manga, comics, or graphic novels. Live text in these formats is tricky, as the “font” of a comic might be the artist’s writing, or part of the image itself. In this method, an accessibility layer would be added, creating a method for “captioning” (displaying live text that is visible to AT and the user directly), or simply providing a textual source for AT that’s not visible on the page (where the text would be displayed in its original form). 
+
+## To Do List (as of Nov 16, 2021)
+Sections to be written: 
+- legibility (Wendy)
+- media overlays (Ken) 
+- considerations for different content types (i.e. text books, cookbooks, children's books, etc.) 
+
+Sample Content to be created: 
+- comic w/ image map
+- textbook
+- cookbook
+- kids book
+- print replica novel/coffee table book
+- poetry
