@@ -29,3 +29,4 @@ Sample Content to be created:
 - print replica novel/coffee table book
 - poetry
 - tour book
+- magazines
