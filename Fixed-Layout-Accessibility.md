@@ -28,3 +28,4 @@ Sample Content to be created:
 - kids book
 - print replica novel/coffee table book
 - poetry
+- tour book
