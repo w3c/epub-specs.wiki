@@ -35,4 +35,6 @@ As a browser implementer, I want to use AI to add alt text to images, but I do n
 
 As an auditor, I want to know if the author intended this image to be described or not. Did the author forget to include an alt text description or was there a conscious decision that this image is sufficiently described in the surrounding text, or that this image is truly decorative and should not be describe or the user informed of its existence.
 
-## Ourworking group have some ideas on how to resolve this issue, but we wanted to start by getting it documented.
+## Resolving
+
+Our working group have some ideas on how to resolve this issue, but we wanted to start by getting it documented.
