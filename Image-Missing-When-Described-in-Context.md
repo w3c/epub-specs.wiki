@@ -29,7 +29,7 @@ I use tools such as Adobe's InDesign which marks all images with alt="" which in
 
 ## Browser's Perspective
 
-As a browser implementer, I want to use AI to add alt text to images, but I do not want to add alt text to images that are adequately described in surrounding text. I have no way of knowing if an image is described by surrounding text, or this image is purly decorative.
+As a browser implementer, I want to use AI to add alt text to images, but I do not want to add alt text to images that are adequately described in surrounding text. I have no way of knowing if an image is described by surrounding text, or this image is purely decorative.
 
 ## Auditor's / Testing Perspective
 
