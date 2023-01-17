@@ -7,7 +7,7 @@ The current ARIA in HTML Specification for the case when an image has `alt=""` s
 
 > img with alt="" role=presentation is NOT RECOMMENDED. No role or aria-* attributes except aria-hidden="true"
 
-The current W3C validator will throw an error when an image has the `role="presentation"`. The validator in this case should throw a warning instead and there is already a GitHub issue and soon to be pull request to resolve this issue.
+The current W3C validator will throw an error when an image has the `role="presentation"`. The validator in this case should throw a warning instead and there is already a [Github issue 1425](https://github.com/validator/validator/issues/1425) and soon to be pull request to resolve this issue.
 
 This assumes all images with `alt=""` has an implicit role of presentation by default. The image element is removed from the accessibility tree thus resulting in nothing spoken to a Screen Reader /AT user (i.e., they have no idea the image even exists) which for purely decorative images is fine, however we have use cases where this is not the desired behavior.
 
