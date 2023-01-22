@@ -49,7 +49,7 @@ As a third-party auditor, I want to know if the author intended this image to be
 
 Our group was reluctant to make technical recommendations, but we believe it would help to clarify the problem.
 
-Role="presentation" is used to identify layout tables and possibly other constructs.  Recently the recommendation  to not use role="presentation" was made, and reversing this decision could contribute to confusion.
+Role="presentation" is used to identify layout tables and possibly other constructs.  Recently the recommendation  to not use role="presentation" on images was made, and reversing this decision could contribute to confusion.
 
 Two new roles could be defined.
 * role="decorative"
@@ -57,4 +57,5 @@ Two new roles could be defined.
 
 DescribedInContext or described InSurroundingText seem pretty long, but they are self-documenting.
  
+We are not married to these terms, and we recognize that there are other possible mechanisms to resolve the problem.
  
