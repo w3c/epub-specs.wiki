@@ -1,17 +1,28 @@
 
-Brief Description: When an important image is adequately described in context by surrounding text, using `alt=""` The presence of a meaningful image is hidden from the At user.
+Brief Description: When an important image is adequately described in context by surrounding text, using `alt=""` The presence of a meaningful image is hidden from the At user. This behavior is inappropriate for a number of reasons. This issue will explain the problem in more detail and suggest some possible solutions.
 
 ## Background
+There are four states that an accessible image can be in:
+
+1. Decorative with alt="" and hidden from the AT.
+2. Adequately described by alt text.
+3. Image that has details in an an extended description to supplement the alt text.
+4. Image is adequately described in the surrounding text and no alt text is needed.
+
+In the past, role="presentation" and alt="" would remove the image from the accessibility tree, which is correct behavior for a decorative image. More recently, all images with alt="" assumes that the image is decorative and removes the image from the accessibility tree, which is incorrect for state 4, where the image is described in surrounding text, and still should be available in the accessibility tree.
 
 The current ARIA in HTML Specification for the case when an image has `alt=""` states:
 
-> img with alt="" role=presentation is NOT RECOMMENDED. No role or aria-* attributes except aria-hidden="true"
+ img with alt="" role=presentation is NOT RECOMMENDED. No role or aria-* attributes except
+ aria-hidden="true"
 
-The current W3C validator will throw an error when an image has the `role="presentation"`. The validator in this case should throw a warning instead and there is already a [Github issue 1425](https://github.com/validator/validator/issues/1425) and soon to be pull request to resolve this issue.
+The current W3C validator will throw an error when an image has the `role="presentation"`. The validator in this case should throw a warning instead of an error, and there is a [Github issue 1425](https://github.com/validator/validator/issues/1425) and soon to be pull request to resolve this issue. This should resolve the problem of legacy contenting having both role="presentation" and alt="", but it does not resolve the state 4  where images are adequately described in surrounding text.
 
-This assumes all images with `alt=""` has an implicit role of presentation by default. The image element is removed from the accessibility tree thus resulting in nothing spoken to a Screen Reader /AT user (i.e., they have no idea the image even exists) which for purely decorative images is fine, however we have use cases where this is not the desired behavior.
+The current recommendation assumes all images with `alt=""` has an implicit role of presentation by default. The image element is removed from the accessibility tree thus resulting in nothing spoken to a Screen Reader /AT user (i.e., they have no idea the image even exists) which for purely decorative images is fine, however we have use cases where this is not the desired behavior.
 
-## User’s Perspective
+We will present the use cases which will make it clear that some kind of additional role values need to be identified.
+
+## USE case: User’s Perspective
 
 As a blind user, I do not want to be bothered with purely decorative images, and I want to know the location of an image as I encounter text that is describing the image.
 
@@ -20,21 +31,30 @@ As a blind user, I want to navigate to meaningful images. I can use JAWS and NVD
 As a blind user I get confused when I hear a figure caption, but no image is present. I read a figure caption, which many times provides a good description of the image in the figure, but to my surprise, there is no image reported by my screen reader.
 
 
-## Publisher’s Perspective
+## USE case: Publisher’s Perspective
 
 As a publisher, in my workflow I want to identify images that are purely decorative and distinguish them from those that are adequately described in surrounding text.
 
-I use tools such as Adobe's InDesign which marks all images with `alt=""` which in the current HTML validation scheme means my files are all compliant at least syntactically although would fail WCAG-A 1.1.1.
+I use vendors and I want to easily check their work to see if the decorative images and those images that are sufficiently described in surrounding text  are properly treated. Currently, I have no way to tell the difference.
 
-
-## Browser's Perspective
+## USE Case: Browser's Perspective
 
 As a browser implementer, I want to use AI to add alt text to images, but I do not want to add alt text to images that are adequately described in surrounding text. I have no way of knowing if an image is described by surrounding text, or this image is purely decorative.
 
-## Auditor's / Testing Perspective
+## USE Case: Auditor's / Testing Perspective
 
-As an auditor, I want to know if the author intended this image to be described or not. Did the author forget to include an alt text description or was there a conscious decision that this image is sufficiently described in the surrounding text, or that this image is truly decorative and should not be describe or the user informed of its existence.
+As a third-party auditor, I want to know if the author intended this image to be described or not. Did the author forget to include an alt text description or was there a conscious decision that this image is sufficiently described in the surrounding text, or that this image is truly decorative and should not be describe or the user informed of its existence.
 
 ## Resolving
 
-Our working group have some ideas on how to resolve this issue, but we wanted to start by getting it documented.
+Our group was reluctant to make technical recommendations, but we believe it would help to clarify the problem.
+
+Role="presentation" is used to identify layout tables and possibly other constructs.  Recently the recommendation  to not use role="presentation" was made, and reversing this decision could contribute to confusion.
+
+Two new roles could be defined.
+* role="decorative"
+* Role="describedInContext"
+
+DescribedInContext or described InSurroundingText seem pretty long, but they are self-documenting.
+ 
+ 
