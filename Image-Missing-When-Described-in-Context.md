@@ -37,9 +37,9 @@ As a publisher, in my workflow I want to identify images that are purely decorat
 
 I use vendors and I want to easily check their work to see if the decorative images and those images that are sufficiently described in surrounding text  are properly treated. Currently, I have no way to tell the difference.
 
-## USE Case: Browser's Perspective
+## USE Case: Remediation Developer using AI Perspective
 
-As a browser implementer, I want to use AI to add alt text to images, but I do not want to add alt text to images that are adequately described in surrounding text. I have no way of knowing if an image is described by surrounding text, or this image is purely decorative.
+As a Remediation Developer integrating solutions into browser implementations, I want to use AI to add alt text to images, but I do not want to add alt text to images that are adequately described in surrounding text. Browsers are looking at ways to use AI to improve the accessibility of images on web pages. However, we have no way of knowing if an image is described by surrounding text, or this image is purely decorative. We need to know if the author has intentionally not added alt text or if the image is decorative. We are prepared to add Alt text when the author has neglected to include alt text, but we have no way of knowing the author's intent for sure. 
 
 ## USE Case: Auditor's / Testing Perspective
 
