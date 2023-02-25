@@ -56,6 +56,9 @@ Two new roles could be defined.
 * Role="describedInContext"
 
 DescribedInContext or described InSurroundingText seem pretty long, but they are self-documenting.
- 
+
+We also recognize that making the recommendation to include something like, "described in surrounding text." as Alt text would partially solve  the problem. However, this approach would require each publisher to build their own workflow solution, which would be prone to error. Also, it is unclear how alt text with a suggested string would be addressed internationally.
+
+
 We are not married to these terms, and we recognize that there are other possible mechanisms to resolve the problem.
  
