@@ -1,5 +1,5 @@
 
-Brief Description: When an important image is adequately described in context by surrounding text, using `alt=""` The presence of a meaningful image is hidden from the At user. This behavior is inappropriate for a number of reasons. This issue will explain the problem in more detail and suggest some possible solutions.
+Brief Description: When an important image is adequately described in context by surrounding text, using `alt=""` The presence of a meaningful image is hidden from the AT user. This behavior is inappropriate for a number of reasons. This issue will explain the problem in more detail and suggest some possible solutions.
 
 ## Background
 There are four states that an accessible image can be in:
