@@ -1,6 +1,6 @@
 # Current list; check those that we keep
 
-- [ ] a11y-needs-resolution
+- [x] a11y-needs-resolution
 - [ ] a11y-tracker
 - [ ] Accessibility11
 - [ ] Agenda+ F2F
