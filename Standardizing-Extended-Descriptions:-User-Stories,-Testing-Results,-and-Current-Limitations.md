@@ -21,6 +21,7 @@ The following user stories demonstrate requirements that extend beyond EPUB to e
 - As a screen reader user I want extended descriptions to be programmatically identifiable, so that my assistive technology can announce their availability
 - As a screen reader user I want to return to the exact location where I accessed an extended description, so that I maintain my reading flow and don't lose context
 - As a screen reader user I want links to extended descriptions and the containers of extended descriptions to be programmatically identifiable, so that my assistive technology can announce a richer experience
+- As a screen reader user I want to know when an extended description begins and ends, so as not to confuse it with the main content or other nearby extended descriptions
 
 ### Visual Reader
 
