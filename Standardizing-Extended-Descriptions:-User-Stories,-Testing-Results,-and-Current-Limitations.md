@@ -4,13 +4,13 @@ This document outlines use cases for extended descriptions in EPUB and web conte
 
 Web standards provide multiple mechanisms for extended descriptions (`summary`/`details` elements, links, `aria-details` attribute), but each presents limitations in publishing contexts (both in EPUB and on the web). The `summary`/`details` pattern becomes problematic in paginated content, as these elements can break across page boundaries, disrupting the user experience.
 
-The `aria-details` attribute serves a valuable function in helping assistive technologies locate extended description content. However, a critical gap emerges when content creators place extended descriptions in separate HTML files to maintain content organization and reduce file size. In such cases, `aria-details` can reference a link (`a` element) to the external file, but the link itself lacks specific semantics to identify its purpose. Without semantic markers on the link, assistive technologies and user agents cannot programmatically determine that the link leads to an extended description rather than to other supplementary content like footnotes, glossaries, or general references.
+The `aria-details` attribute serves a valuable function in helping assistive technologies locate extended description content. However, a critical gap emerges when content creators place extended descriptions in separate HTML files to maintain content organization and reduce file size. In such cases, `aria-details` can reference a link (`a` element) to the external file, but the link itself lacks specific semantics to identify its purpose. Without semantic markers on the link, assistive technologies, text-to-speech engines and user agents cannot programmatically determine that the link leads to an extended description rather than to other supplementary content like footnotes, glossaries, or general references.
 
 This semantic gap means that while `aria-details` successfully points to the link element, the chain of programmatic relationships breaks at that point. User agents and reading systems cannot identify with certainty what type of content the link references, limiting their ability to provide specialized user interface treatments or enhanced navigation features for extended descriptions.
 
 Similarly, extended description containers in the target documents are commonly marked up as generic `section` elements without distinctive semantics. This absence of specific semantic roles makes it impossible for automated tools, quality assurance systems, or adaptive user interfaces to distinguish extended description content from other sections within the document structure. Establishing clear semantic roles for both the linking elements and the description containers would address this gap and enable richer, more accessible user experiences.
 
-It is worth noting that similar semantic identification challenges have been successfully addressed in other contexts. For example, DPUB ARIA roles provide the `doc-footnote` and `doc-noteref` roles to clearly identify notes and their references, enabling assistive technologies to announce them appropriately and user agents to implement specialized navigation features. This precedent demonstrates the value of specific semantic roles for different types of linked supplementary content.
+It is worth noting that similar semantic identification challenges have been successfully addressed in other contexts. For example, DPUB ARIA roles provide the `doc-footnote` and `doc-noteref` roles to clearly identify notes and their references, enabling assistive technologies and text-to-speech engines to announce them appropriately and user agents to implement specialized navigation features. This precedent demonstrates the value of specific semantic roles for different types of linked supplementary content.
 
 ## User Stories
 
@@ -37,6 +37,8 @@ User Agents in the publishing world are EPUB Reading Systems that are usually bu
 - As a user agent developer I want programmatically identifiable extended descriptions, so I can allow readers to escape and skip them
 
 ### Content Creator
+
+Content Creators in the publishing world are mostly publishers that are usually create digital publications (in EPUB) that are distributed and consumed in different EPUB Reading Systems. User experience management is normally left to EPUB Reading Systems, which enable content features based on semantic structure (e.g. footnote management).
 
 - As a content creator I want clear, standardized markup patterns for extended descriptions, so that I can ensure consistency and accessibility across my content
 - As a content creator I want extended descriptions to work consistently across different user agents, so that all users receive the same accessible experience
