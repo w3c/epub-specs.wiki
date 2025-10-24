@@ -68,3 +68,11 @@ Testing revealed three additional constraints when attempting workarounds using 
 2. **Computational Overhead**: XPath approaches require user agents to perform complex document preprocessing and DOM traversal operations for each extended description discovery. This creates significant computational burden, particularly in documents with multiple images or when processing large content collections.
 
 3. **Implementation Complexity**: XPath-based solutions demand sophisticated parsing logic from user agents, making implementation more error-prone and resource-intensive compared to direct, imperative markup approaches.
+
+## Problem Statement
+
+The analysis of current implementations and user requirements reveals several open questions that need to be addressed to achieve a comprehensive solution for extended descriptions:
+
+- How can we reduce the computational overhead associated with reverse check `aria-details` to identify links to extended descriptions?
+- How can programmatic relationships be maintained when extended descriptions reside in separate HTML files?
+- How can we identify extended description containers across document boundaries?
