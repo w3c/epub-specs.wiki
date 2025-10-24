@@ -16,12 +16,12 @@ It is worth noting that similar semantic identification challenges have been suc
 
 The following user stories demonstrate requirements that extend beyond EPUB to encompass the broader web ecosystem. While digital publishing formats like EPUB face unique challenges such as pagination and offline reading environments, the fundamental accessibility needs for extended descriptions are universal across all digital content platforms. Web applications, educational platforms, news websites, and online documentation systems all serve users with diverse abilities who require detailed descriptions of complex visual content. The semantic markup patterns and programmatic identification methods needed for extended descriptions must therefore work consistently across web standards and publishing formats to ensure a seamless accessible experience. Publishers often repurpose content across multiple channels—from EPUB to web to mobile applications—making cross-platform compatibility essential. Additionally, many modern reading systems and content management platforms are web-based, meaning that solutions developed for web accessibility directly impact the publishing workflow and user experience in digital books.
 
-### Screen Reader User
+### Text-To-Speech or Screen Reader User
 
-- As a screen reader user I want extended descriptions to be programmatically identifiable, so that my assistive technology can announce their availability
-- As a screen reader user I want to return to the exact location where I accessed an extended description, so that I maintain my reading flow and don't lose context
-- As a screen reader user I want links to extended descriptions and the containers of extended descriptions to be programmatically identifiable, so that my assistive technology can announce a richer experience
-- As a screen reader user I want to know when an extended description begins and ends, so as not to confuse it with the main content or other nearby extended descriptions
+- As a text-to-speech or screen reader user I want extended descriptions to be programmatically identifiable, so that the technology can announce their availability
+- As a text-to-speech or screen reader user I want to return to the exact location where I accessed an extended description, so that I maintain my reading flow and don't lose context
+- As a text-to-speech or screen reader user I want links to extended descriptions and the containers of extended descriptions to be programmatically identifiable, so that my technology can announce a richer experience
+- As a text-to-speech or screen reader user I want to know when an extended description begins and ends, so as not to confuse it with the main content or other nearby extended descriptions
 
 ### Visual Reader
 
