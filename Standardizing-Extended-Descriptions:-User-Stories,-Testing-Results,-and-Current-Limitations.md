@@ -1,5 +1,7 @@
 This document outlines use cases for extended descriptions in EPUB and web content, addressing the need for standardized semantic markup and consistent reading system behavior. Extended descriptions provide detailed textual alternatives for complex visual content including images, diagrams, tables, videos, and mathematical formulas. The standardization of extended descriptions is important for interoperability, and user experience consistency across the digital publishing ecosystem.
 
+This document first presents important use cases from various stakeholder perspectives, then elaborates the [problem statement](#problem-statement) based on testing results and current technical limitations.
+
 ## State of the Art
 
 Web standards provide multiple mechanisms for extended descriptions (`summary`/`details` elements, links, `aria-details` attribute), but each presents limitations in publishing contexts (both in EPUB and on the web). The `summary`/`details` pattern becomes problematic in paginated content, as these elements can break across page boundaries, disrupting the user experience.
@@ -17,6 +19,8 @@ It is worth noting that similar semantic identification challenges have been suc
 The following user stories demonstrate requirements that extend beyond EPUB to encompass the broader web ecosystem. While digital publishing formats like EPUB face unique challenges such as pagination and offline reading environments, the fundamental accessibility needs for extended descriptions are universal across all digital content platforms. Web applications, educational platforms, news websites, and online documentation systems all serve users with diverse abilities who require detailed descriptions of complex visual content. The semantic markup patterns and programmatic identification methods needed for extended descriptions must therefore work consistently across web standards and publishing formats to ensure a seamless accessible experience. Publishers often repurpose content across multiple channels—from EPUB to web to mobile applications—making cross-platform compatibility essential. Additionally, many modern reading systems and content management platforms are web-based, meaning that solutions developed for web accessibility directly impact the publishing workflow and user experience in digital books.
 
 ### Text-To-Speech or Screen Reader User
+
+Text-To-Speech in this context refers to the audio rendering functionality built into reading systems (such as read-aloud features in EPUB readers), in addition to dedicated screen readers.
 
 - As a text-to-speech or screen reader user I want extended descriptions to be programmatically identifiable, so that the technology can announce their availability
 - As a text-to-speech or screen reader user I want to return to the exact location where I accessed an extended description, so that I maintain my reading flow and don't lose context
