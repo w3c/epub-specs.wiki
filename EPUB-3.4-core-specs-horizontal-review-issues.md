@@ -31,4 +31,4 @@ TBD
 - Added a11y:contactEmail to allow EPUB creators to include a contact email for additional accessibility info and to express concerns. See [issue 2702](https://github.com/w3c/epub-specs/issues/2702).
 
 ### Additional comments
-TBD
+The working group considered making WCAG 2.1 the minimum requirement for conformance to the standard but opted to leave conformance to 2.0 as the minimum for now (with conformance to the latest version of WCAG continuing to be a recommendation of the specification). WCAG 2.0 is still in use and not accepting conformance to it could discourage adoption in regions where legal frameworks do not enforce a higher standard.
