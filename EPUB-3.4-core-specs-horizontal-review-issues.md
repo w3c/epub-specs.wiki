@@ -8,6 +8,7 @@
 - Moved font obfuscation to outdated features. See [issue 2807](https://github.com/w3c/epub-specs/issues/2807).
 - Added caution that SHA-1 is being phased out so other methods of protecting fonts than the font obfuscation are advised. See [issue 2807](https://github.com/w3c/epub-specs/issues/2807).
 - Removed references to reflowable documents being allowed in spreads and clarified that spread placement properties only apply to pre-paginated documents. See [pull request 2844](https://github.com/w3c/epub-specs/pull/2844#issuecomment-3632673767).
+- Added support for JPEG XL as a core media type for images. See [issue 2896](https://github.com/w3c/epub-specs/issues/2896).
 
 ### Additional comments
 A major issues for this revision was to check again if there is any desire in the publishing community to support the html syntax of html given that the use of the xml syntax is now advised against. After surveying publishers, vendors, authoring tool and reading system developers, the general consensus was that any change now was not worth the disruption and the problems of html content not working/rendering with the existing publishing ecosystem. A publishing format that supports the html syntax and makes other moves away from an xml-first workflow is no longer in scope for EPUB 3 but will be considered for a successor format.
