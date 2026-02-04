@@ -11,7 +11,7 @@ EPUB 3.4 is mostly a maintenance release, with only a few changes affecting func
 
 - [EPUB 3.4 core specs horizontal review issues](https://github.com/w3c/epub-specs/wiki/EPUB-3.4-core-specs-horizontal-review-issues)
 
-The only relevant change is the [inclusion of Internationalization tag set (ITS)](https://www.w3.org/TR/epub-34/#sec-xhtml-its) into the Recommendation as valid attributes in EPUB content documents.
+The only relevant change is the [inclusion of Internationalization tag set (ITS)](https://www.w3.org/TR/epub-34/#sec-xhtml-its) into the Recommendation as valid attributes in EPUB content documents. No change would require re-opening a [closed issue or PR on internationalization](https://github.com/w3c/epub-specs/issues?q=label%3Ai18n-needs-resolution%20OR%20label%3Ai18n-tracker).
 
 Nevertheless, this self-review refers to the specifications as a whole.
 
