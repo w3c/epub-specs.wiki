@@ -38,17 +38,17 @@ A further fact on the package document that is important for this review: the �
 The EPUB 3.4 specification family consists of four Recommendations in preparation:
 
 - [EPUB 3.4](https://w3c.github.io/epub-specs/epub34/authoring/) specifies the content structure of an EPUB 3.4 document. This is the core specification for the authors of an EPUB 3.4 publication, and specifies the features described above.
-- [EPUB 3.4 Reading Systems](https://w3c.github.io/epub-specs/epub34/rs/) specifies the conformance requirements for EPUB 3.4 reading systems, which comprise stand alone reading applications, software embedded in a reading device, but also the behavior of a browser extension.
+- [EPUB Reading Systems 3.4](https://w3c.github.io/epub-specs/epub34/rs/) specifies the conformance requirements for EPUB 3.4 reading systems, which comprise stand alone reading applications, software embedded in a reading device, but also the behavior of a browser extension.
 - [EPUB Accessibility 1.2](https://w3c.github.io/epub-specs/epub34/a11y/) specifies the content conformance requirements for verifying the accessibility of EPUB publications.
 - [EPUB Annotations 3.4](https://w3c.github.io/epub-specs/epub34/annotations/) defines a profile of the [Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) by specifying a subset of the properties allowed in this model, and adding properties deemed useful to satisfy the use cases. ***This document is new in 3.4 and is still in WD. It will be subject of a separate i18n self-review and horizontal review request.***
 
-Note that the EPUB 3.4 Reading System says, as part of the conformance requirements:
+Note that EPUB Reading Systems 3.4 says, as part of the conformance requirements:
 
 > It MUST honor all presentation logic expressed through the Package Document [EPUB-34] (e.g., the reading order, fallback chains, page progression direction and fixed layouts).
 
 As for the EPUB Accessibility 1.2 document, it concentrates on accessibility requirements for EPUB Publications; in some sense, its relation to the other specification is a bit like the relationship of the WCAG Recommendations to HTML.
 
-As a consequence, each check refer, primarily, to the the EPUB 3.4 specification itself; unless otherwise stated, the quote above covers the EPUB 3.4 Reading Systems and the EPUB Accessibility 1.2 documents’ checks as well.
+As a consequence, each check refer, primarily, to the the EPUB 3.4 specification itself; unless otherwise stated, the quote above covers the EPUB Reading Systems 3.4 and the EPUB Accessibility 1.2 documents’ checks as well.
 
 ---
 
@@ -182,7 +182,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 1. [x] <a class="self" href="#bidi_lang">​</a>Do not assume that direction can be determined from language information. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_lang">more</a>
 
    **EPUB 3.4 Check:** this is covered by the [definition of the `dir` attribute](https://w3c.github.io/epub-specs/epub34/authoring/#attrdef-dir)
-   **EPUB 3.4. Reading Systems Check:** this is covered by the [`dir` attribute processing](https://w3c.github.io/epub-specs/epub34/rs/#dir)
+   **EPUB Reading Systems 3.4 Check:** this is covered by the [`dir` attribute processing](https://w3c.github.io/epub-specs/epub34/rs/#dir)
 
 ### Base direction values
 1. [x] <a class="self" href="#bidi_values">​</a>Values for the default base direction should include left-to-right, right-to-left, and auto. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_values">more</a>
