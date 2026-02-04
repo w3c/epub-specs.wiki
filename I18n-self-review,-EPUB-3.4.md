@@ -182,6 +182,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 1. [x] <a class="self" href="#bidi_lang">​</a>Do not assume that direction can be determined from language information. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_lang">more</a>
 
    **EPUB 3.4 Check:** this is covered by the [definition of the `dir` attribute](https://w3c.github.io/epub-specs/epub34/authoring/#attrdef-dir)
+
    **EPUB Reading Systems 3.4 Check:** this is covered by the [`dir` attribute processing](https://w3c.github.io/epub-specs/epub34/rs/#dir)
 
 ### Base direction values
@@ -233,6 +234,7 @@ _The content of this section is not relevant for EPUB, insofar as the metadata i
 2. [X] <a class="self" href="#bidi_strings_heuristics">​</a>Specify that consumers of strings should use  heuristics, preferably based on the Unicode Standard first-strong algorithm, to detect the base direction of a string except where metadata is provided. <a href="https://w3c.github.io/string-meta/#best-practices-recommendations-and-gaps">more</a>
 
     **EPUB 3.4 Check:** covered by the [`dir` attribute specification](https://w3c.github.io/epub-specs/epub34/authoring/#attrdef-dir)
+
     **EPUB 3.4 Reading System Check:** covered by the [`dir` attribute behavior](https://w3c.github.io/epub-specs/epub34/rs/#dir)
 
 3. [x] <a class="self" href="#bidi_strings_default">​</a>Where possible, define a field to  indicate the default direction for all strings in a given resource or document. <a href="https://w3c.github.io/string-meta/#best-practices-recommendations-and-gaps">more</a>
@@ -258,6 +260,7 @@ _There is no mechanism to set inline directionality in the metadata elements bey
 1. [x] <a class="self" href="#bidi_inline_change">​</a>It must be possible to indicate spans of inline text where the base direction changes. If markup is available, this is the preferred method. Otherwise your specification must require that Unicode control characters are recognized by the receiving application, and correctly implemented.
 
     **EPUB 3.4 Check:** The reference is to the core BIDI, which covers this.
+
     **EPUB 3.4 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub34/rs/#dir) specifies this.
 
 2. [x] <a class="self" href="#bidi_inline_auto">​</a>It must be possible to also set the direction for a span to auto. This means that the base direction will be determined by examining the content itself. A typical approach here would be to set the direction based on the first strong directional character outside of any markup. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_inline_auto">more</a>
@@ -267,11 +270,13 @@ _There is no mechanism to set inline directionality in the metadata elements bey
 3. [x] <a class="self" href="#bidi_inline_rli">​</a>If users use Unicode bidirectional control characters, the isolating RLI/LRI/FSI with PDI characters must be supported by the application and recommended (rather than RLE/LRE with PDF) by the spec.
 
     **EPUB 3.4 Check:** The reference is to the core BIDI, which covers this.
+
     **EPUB 3.4 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub34/rs/#dir) specifies this.
 
 4. [x] <a class="self" href="#bidi_inline_rlm">​</a>Use of RLM/LRM should be appropriate, and expectations of what those controls can and cannot do should be clear in the spec. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_inline_rlm">more</a>
 
     **EPUB 3.4 Check:** The reference is to the core BIDI, which covers this.
+
     **EPUB 3.4 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub34/rs/#dir) specifies this.
 
 5. [x] <a class="self" href="#bidi_inline_dedicated_attr">​</a>For markup, provide dedicated attributes for control of base direction and bidirectional overrides; do not rely on the user applying style properties to arbitrary markup to achieve bidi control.
