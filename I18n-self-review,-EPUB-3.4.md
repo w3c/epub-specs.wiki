@@ -1,30 +1,31 @@
 # Background information for reviewers
 
-The particularity of the EPUB is its structure (see also [the overview diagram](https://www.w3.org/TR/epub-overview-33/images/epub.svg)). At first approximation an EPUB instance is a packaged Web site. The real content are in XHTML + CSS, SVG + CSS, possibly MathML, images, etc. The EPUB specification does not redefine these content specific formats, just refers to it. This also means that _most_ of the internationalization features on, say, typography, search on text, writing directions, localization of items like names or dates, etc. depend on the i18n features of those formats, and EPUB takes these granted. Because those formats are the subjects of W3C specifications with a rigorous i18n review, it is not necessary to perform those i18n reviews for the EPUB specification proper.
+The particularity of the EPUB is its structure (see also [the overview diagram](https://www.w3.org/TR/epub-overview-34/images/epub.svg)). At first approximation an EPUB instance is a packaged Web site. The real content are in XHTML + CSS, SVG + CSS, possibly MathML, images, etc. (The EPUB specification relies on the XML serialization of HTML, referred to as XHTML in this context.) The EPUB specification does not redefine these content specific formats, just refers to it. This also means that _most_ of the internationalization features on, say, typography, search on text, writing directions, localization of items like names or dates, etc. depend on the i18n features of those formats, and EPUB takes these granted. Because those formats are the subjects of W3C specifications with a rigorous i18n review, it is not necessary to perform those i18n reviews for the EPUB specification proper.
 
 EPUB does add additional information and structure to the collection of content files. These are:
 
-1. A set of XML files on the physical packaging format, called the [Open Container Format](https://www.w3.org/TR/epub-33/#sec-ocf). 
-2. A [navigation document](https://www.w3.org/TR/epub-33/#sec-nav) that is used by a reading system to display the table of contents. The navigation file is defined to be in XHTML format, using standard markup.
-3. A [package document](https://www.w3.org/TR/epub-33/#sec-package-doc), essentially a set of metadata items that governs the behaviors of “Reading Systems”, i.e., the piece of software and hardware that presents the EPUB content to the end user. This document is defined in XML.
+1. A set of XML files on the physical packaging format, called the [Open Container Format](https://www.w3.org/TR/epub-34/#sec-ocf). 
+2. A [navigation document](https://www.w3.org/TR/epub-34/#sec-nav) that is used by a reading system to display the table of contents. The navigation file is defined to be in XHTML format, using standard markup.
+3. A [package document](https://www.w3.org/TR/epub-34/#sec-package-doc), essentially a set of metadata items that governs the behaviors of “Reading Systems”, i.e., the piece of software and/or hardware that presents the EPUB content to the end user. This document is defined in XML.
 
 The Open Container Format has no user facing and/or textual content, it is therefore irrelevant as far as i18n is concerned. Also, because the navigation document is in XHTML, the aforementioned comment applies to it, too: its internationalization and localization features are dependent on the i18n features of XHTML + CSS.
 
-The [package document](https://www.w3.org/TR/epub-33/#sec-package-doc), however, does include textual information that, directly or indirectly, does influence the behavior of reading systems and needs an i18n review. In other words _**this (self) review is done on the i18n features of the  [package document](https://www.w3.org/TR/epub-33/#sec-package-doc)**_. 
+The [package document](https://www.w3.org/TR/epub-34/#sec-package-doc), however, does include textual information that, directly or indirectly, does influence the behavior of reading systems and needs an i18n review. In other words _**this (self) review is done on the i18n features of the  [package document](https://www.w3.org/TR/epub-34/#sec-package-doc)**_. 
 
 A further fact on the package document that is important for this review: the “textual” elements, i.e., those XML elements within the package document that contain natural text (title, creator, subject, accessibility summary, etc.) are _not_ specified directly by the EPUB specification either. Those elements are all either [Dublin Core metadata terms and elements](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-3), controlled by [Dublin Core™ Metadata Initiative (DCMI)](https://dublincore.org/), or [schema.org elements](https://schema.org), controlled by the schema.org process. The EPUB specification “just” uses them. The “native” elements in the specifications, i.e., XML elements defined in a namespace that is controlled by this Specification, are all “structural” elements, e.g., links, so-called spine items, etc., that do not contain textual content.
 
 ## Specification structure
 
-The EPUB 3.3 specification consists of three Recommendations in preparation:
+The EPUB 3.4 specification consists of four Recommendations in preparation:
 
-- [EPUB 3.3](https://w3c.github.io/epub-specs/epub33/core/) specifies the content structure of an EPUB 3.3 document. This is the core specification for the authors of an EPUB 3.3 publication, and specifies the features described above.
-- [EPUB 3.3 Reading Systems](https://w3c.github.io/epub-specs/epub33/rs/) specifies the conformance requirements for EPUB 3.3 reading systems, which comprise stand alone reading applications, software embedded in a reading device, but also the behavior of a browser extension.
-- [EPUB Accessibility 1.1](https://w3c.github.io/epub-specs/epub33/a11y/) specifies the content conformance requirements for verifying the accessibility of EPUB publications. 
+- [EPUB 3.4](https://w3c.github.io/epub-specs/epub34/authoring/) specifies the content structure of an EPUB 3.4 document. This is the core specification for the authors of an EPUB 3.4 publication, and specifies the features described above.
+- [EPUB 3.4 Reading Systems](https://w3c.github.io/epub-specs/epub34/rs/) specifies the conformance requirements for EPUB 3.4 reading systems, which comprise stand alone reading applications, software embedded in a reading device, but also the behavior of a browser extension.
+- [EPUB Accessibility 1.2](https://w3c.github.io/epub-specs/epub34/a11y/) specifies the content conformance requirements for verifying the accessibility of EPUB publications. 
+- [EPUB Annotations 3.4](https://w3c.github.io/epub-specs/epub34/annotations/) defines a profile of the [Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) by specifying a subset of the properties allowed in this model, and adding properties deemed useful to satisfy the use cases. ***This document is new, still in preparation, and will be subject of a separate i18n self-review and should be treated separately.***
 
-Note that the EPUB 3.3 Reading System says, as part of the conformance requirements:
+Note that the EPUB 3.4 Reading System says, as part of the conformance requirements:
 
-> It MUST honor all presentation logic expressed through the Package Document [EPUB-33] (e.g., the reading order, fallback chains, page progression direction and fixed layouts).
+> It MUST honor all presentation logic expressed through the Package Document [EPUB-34] (e.g., the reading order, fallback chains, page progression direction and fixed layouts).
 
 As for the EPUB Accessibility 1.1 document, it concentrates on accessibility requirements for EPUB Publications; in some sense, its relation to the other specification is a bit like the relationship of the WCAG Recommendations to HTML. 
 
