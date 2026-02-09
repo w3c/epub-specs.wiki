@@ -430,7 +430,8 @@ These all relate to the `dc:creator` and `dc:contributor` elements, as defined b
 
     **EPUB 3.4 Check:** n/a.
 
-<style type="text/css">
+<style
+   type="text/css">
 .markdown-body code {
    padding: 0;
 }
