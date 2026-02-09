@@ -429,10 +429,3 @@ These all relate to the `dc:creator` and `dc:contributor` elements, as defined b
 19. [x] <a class="self" href="#loc_names_latin_native">​</a>You may want to store the name in both Latin and native scripts, in which case you probably need to ask the user to submit their name in both native script and Latin-only form, as separate items.  <a href="https://www.w3.org/International/questions/qa-personal-names#encoding">more</a>
 
     **EPUB 3.4 Check:** n/a.
-
-<style
-   type="text/css">
-.markdown-body code {
-   padding: 0;
-}
-</style>
