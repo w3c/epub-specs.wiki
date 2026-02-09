@@ -267,7 +267,7 @@ _There is no mechanism to set inline directionality in the metadata elements bey
 
 2. [x] <a class="self" href="#bidi_inline_auto">​</a>It must be possible to also set the direction for a span to auto. This means that the base direction will be determined by examining the content itself. A typical approach here would be to set the direction based on the first strong directional character outside of any markup. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_inline_auto">more</a>
 
-    **EPUB 3.4 Check:** n/a. There is no extra markup for the metadata items.
+    **EPUB 3.4 Check:** n/a. There is no extra markup for the metadata items; all metadata are string only. 
 
 3. [x] <a class="self" href="#bidi_inline_rli">​</a>If users use Unicode bidirectional control characters, the isolating RLI/LRI/FSI with PDI characters must be supported by the application and recommended (rather than RLE/LRE with PDF) by the spec.
 
