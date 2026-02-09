@@ -11,27 +11,29 @@ EPUB 3.4 is mostly a maintenance release, with only a few changes affecting func
 
 - [EPUB 3.4 core specs horizontal review issues](https://github.com/w3c/epub-specs/wiki/EPUB-3.4-core-specs-horizontal-review-issues)
 
-The only relevant change is the [inclusion of Internationalization tag set (ITS)](https://www.w3.org/TR/epub-34/#sec-xhtml-its) into the Recommendation as valid attributes in EPUB content documents. No change would require re-opening a [closed issue or PR on internationalization](https://github.com/w3c/epub-specs/issues?q=label%3Ai18n-needs-resolution%20OR%20label%3Ai18n-tracker).
+The only relevant change is the [inclusion of Internationalization tag set (ITS)](https://www.w3.org/TR/epub-34/#sec-xhtml-its) into the Recommendation as valid attributes in EPUB content documents. We do not believe any of the changes would require re-opening a [closed issue or PR on internationalization](https://github.com/w3c/epub-specs/issues?q=label%3Ai18n-needs-resolution%20OR%20label%3Ai18n-tracker).
 
-Nevertheless, this self-review refers to the specifications as a whole.
+Nevertheless, this self-review has been done on the specifications as a whole.
 
 ## High-level overview of EPUB 3.4
 
-(There is also a separate [EPUB Overview](https://www.w3.org/TR/epub-overview-34/) document; this section concentrates on what is relevant for i18n review.)
+(There is also a separate [EPUB Overview](https://www.w3.org/TR/epub-overview-34/) document; this section concentrates on what is relevant for the i18n review.)
 
-The particularity of the EPUB is its structure (see also [the overview diagram](https://www.w3.org/TR/epub-overview-34/images/epub.svg)). At first approximation an EPUB instance is a packaged Web site. The real content are in XHTML + CSS, SVG + CSS, possibly MathML, images, etc. (The EPUB specification relies on the XML serialization of HTML, referred to as XHTML in this context.) The EPUB specification does not redefine these content specific formats, just refers to it. This also means that _most_ of the internationalization features on, say, typography, search on text, writing directions, localization of items like names or dates, etc. depend on the i18n features of those formats, and EPUB takes these granted. Because those formats are the subjects of W3C specifications with a rigorous i18n review, it is not necessary to perform those i18n reviews for the EPUB specification proper.
+The particularity of the EPUB is its structure (see also [the overview diagram](https://www.w3.org/TR/epub-overview-34/images/epub.svg)). At first approximation an EPUB instance is a packaged Web site. The real content are in XHTML + CSS, SVG + CSS, possibly MathML, images, etc. (The EPUB specification relies on the XML serialization of HTML, referred to as XHTML in this context.) The EPUB specification does not redefine these content specific formats, just refers to them. This also means that _most_ of the internationalization features on, say, typography, search on text, writing directions, localization of items like names or dates, etc. depend on the i18n features of those formats, and EPUB takes these granted. Because those formats are the subjects of W3C specifications with a rigorous i18n review, it is not necessary to perform those i18n reviews for the EPUB specification proper.
 
-EPUB does add additional information and structure to the collection of content files. These are:
+EPUB also refers to different approaches for [aural rendering](https://www.w3.org/TR/epub-34/#sec-aural-rendering), based on technologies like, for example, [SMIL](https://www.w3.org/TR/SMIL3/), [SSML](https://www.w3.org/TR/speech-synthesis11/), the usage of [pronunciation lexicons](https://www.w3.org/TR/pronunciation-lexicon/), or [CSS Speech](https://www.w3.org/TR/css-speech-1/). Here again, EPUB does not add any new features to those W3C specifications, and relies on the internationalization characteristics that are inherent to those technologies.
+
+On the other hand, EPUB does add additional information and structure to the collection of content files. These are:
 
 1. A set of XML files on the physical packaging format, called the [Open Container Format](https://www.w3.org/TR/epub-34/#sec-ocf).
 2. A [navigation document](https://www.w3.org/TR/epub-34/#sec-nav) that is used by a reading system to display the table of contents. The navigation file is defined to be in XHTML format, using standard markup.
-3. A [package document](https://www.w3.org/TR/epub-34/#sec-package-doc), essentially a set of metadata items that governs the behaviors of “Reading Systems”, i.e., the piece of software and/or hardware that presents the EPUB content to the end user. This document is defined in XML.
+3. A [package document](https://www.w3.org/TR/epub-34/#sec-package-doc), essentially a set of metadata items that governs the behaviors of “Reading Systems”, i.e., the piece of software and/or hardware that presents the EPUB content to the end user. An example of such control is the final [layout](https://www.w3.org/TR/epub-34/#sec-layouts) of the publication. This document is defined in XML.
 
 The Open Container Format has no user facing and/or textual content, it is therefore irrelevant as far as i18n is concerned. Also, because the navigation document is in XHTML, the aforementioned comment applies to it, too: its internationalization and localization features are dependent on the i18n features of XHTML + CSS.
 
 The [package document](https://www.w3.org/TR/epub-34/#sec-package-doc), however, does include textual information that, directly or indirectly, does influence the behavior of reading systems and needs an i18n review. In other words _**this (self) review is done on the i18n features of the  [package document](https://www.w3.org/TR/epub-34/#sec-package-doc)**_.
 
-A further fact on the package document that is important for this review: the “textual” elements, i.e., those XML elements within the package document that contain natural text (title, creator, subject, accessibility summary, etc.) are _not_ specified directly by the EPUB specification either. Those elements are all either [Dublin Core metadata terms and elements](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-3), controlled by [Dublin Core™ Metadata Initiative (DCMI)](https://dublincore.org/), or [schema.org elements](https://schema.org), controlled by the schema.org process. The EPUB specification “just” uses them. The “native” elements in the specifications, i.e., XML elements defined in a namespace that is controlled by this Specification, are all “structural” elements, e.g., links, so-called spine items, etc., that do not contain textual content.
+A further fact on the package document that is important for this review: the “textual” elements, i.e., those XML elements within the package document that contain natural text (title, creator, subject, accessibility summary, etc.) are _not_ specified directly by the EPUB specification either. Those elements are all either [Dublin Core metadata terms and elements](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-3), controlled by the [Dublin Core™ Metadata Initiative (DCMI)](https://dublincore.org/), or [schema.org elements](https://schema.org), controlled by the schema.org process. The EPUB specification “just” uses them. The “native” elements in the specifications, i.e., XML elements defined in a namespace that is controlled by this Specification, are all “structural” elements, e.g., links, so-called spine items, etc., that do not contain textual content.
 
 ## Specification structure
 
@@ -48,7 +50,7 @@ Note that EPUB Reading Systems 3.4 says, as part of the conformance requirements
 
 As for the EPUB Accessibility 1.2 document, it concentrates on accessibility requirements for EPUB Publications; in some sense, its relation to the other specification is a bit like the relationship of the WCAG Recommendations to HTML.
 
-As a consequence, each check refer, primarily, to the the EPUB 3.4 specification itself; unless otherwise stated, the quote above covers the EPUB Reading Systems 3.4 and the EPUB Accessibility 1.2 documents’ checks as well.
+As a consequence, each check refers, primarily, to the the EPUB 3.4 specification itself; unless otherwise stated, the quote above covers the EPUB Reading Systems 3.4 and the EPUB Accessibility 1.2 documents’ checks as well.
 
 ---
 
@@ -69,7 +71,7 @@ yielding the following detailed checklist items below.
 ---
 # Detailed checklist
 
-This checklist for extracted from the [i18n self-review checklist](https://w3c.github.io/bp-i18n-specdev/#ghChecklist), using the outcome of the short checklist above.
+This checklist is extracted from the [i18n self-review checklist](https://w3c.github.io/bp-i18n-specdev/#ghChecklist), using the outcome of the short checklist above.
 
 
 ## Language
@@ -141,7 +143,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
 3. [X] <a class="self" href="#lang_tp_meta">​</a>Consider whether it is necessary to have separate declarations to indicate the text-processing language versus metadata about the expected use of the resource. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#lang_tp_meta">more</a>
 
-    **EPUB 3.4 Check:** This is what the separation among the usage of the `xml:lang` attribute, the `dc:language` tag, and the language setting in the separate content documents.
+    **EPUB 3.4 Check:** This is achieved through the separation among the usage of the `xml:lang` attribute, the `dc:language` tag, and finally the language setting in the separate content documents.
 
 4. [x] <a class="self" href="#lang_mixing">​</a>If there is only one language declaration for a resource, and it has more than one language tag as a value, it must be possible to identify the default text-processing language for the resource. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#lang_tp_meta">more</a>
 
@@ -183,7 +185,7 @@ This checklist for extracted from the [i18n self-review checklist](https://w3c.g
 
    **EPUB 3.4 Check:** this is covered by the [definition of the `dir` attribute](https://w3c.github.io/epub-specs/epub34/authoring/#attrdef-dir)
 
-   **EPUB Reading Systems 3.4 Check:** this is covered by the [`dir` attribute processing](https://w3c.github.io/epub-specs/epub34/rs/#dir)
+   **EPUB Reading Systems 3.4 Check:** this is covered by the [`dir` attribute processing](https://w3c.github.io/epub-specs/epub34/rs/#sec-pkg-doc-base-dir)
 
 ### Base direction values
 1. [x] <a class="self" href="#bidi_values">​</a>Values for the default base direction should include left-to-right, right-to-left, and auto. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_values">more</a>
@@ -235,7 +237,7 @@ _The content of this section is not relevant for EPUB, insofar as the metadata i
 
     **EPUB 3.4 Check:** covered by the [`dir` attribute specification](https://w3c.github.io/epub-specs/epub34/authoring/#attrdef-dir)
 
-    **EPUB 3.4 Reading System Check:** covered by the [`dir` attribute behavior](https://w3c.github.io/epub-specs/epub34/rs/#dir)
+    **EPUB 3.4 Reading System Check:** covered by the [`dir` attribute behavior](https://w3c.github.io/epub-specs/epub34/rs/#sec-pkg-doc-base-dir)
 
 3. [x] <a class="self" href="#bidi_strings_default">​</a>Where possible, define a field to  indicate the default direction for all strings in a given resource or document. <a href="https://w3c.github.io/string-meta/#best-practices-recommendations-and-gaps">more</a>
 
@@ -261,7 +263,7 @@ _There is no mechanism to set inline directionality in the metadata elements bey
 
     **EPUB 3.4 Check:** The reference is to the core BIDI, which covers this.
 
-    **EPUB 3.4 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub34/rs/#dir) specifies this.
+    **EPUB 3.4 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub34/rs/#sec-pkg-doc-base-dir) specifies this.
 
 2. [x] <a class="self" href="#bidi_inline_auto">​</a>It must be possible to also set the direction for a span to auto. This means that the base direction will be determined by examining the content itself. A typical approach here would be to set the direction based on the first strong directional character outside of any markup. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_inline_auto">more</a>
 
@@ -271,13 +273,13 @@ _There is no mechanism to set inline directionality in the metadata elements bey
 
     **EPUB 3.4 Check:** The reference is to the core BIDI, which covers this.
 
-    **EPUB 3.4 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub34/rs/#dir) specifies this.
+    **EPUB 3.4 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub34/rs/#sec-pkg-doc-base-dir) specifies this.
 
 4. [x] <a class="self" href="#bidi_inline_rlm">​</a>Use of RLM/LRM should be appropriate, and expectations of what those controls can and cannot do should be clear in the spec. <a class="local" href="https://w3c.github.io/bp-i18n-specdev/#bidi_inline_rlm">more</a>
 
     **EPUB 3.4 Check:** The reference is to the core BIDI, which covers this.
 
-    **EPUB 3.4 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub34/rs/#dir) specifies this.
+    **EPUB 3.4 Reading System Check:** The [processing behavior of `dir`](https://w3c.github.io/epub-specs/epub34/rs/#sec-pkg-doc-base-dir) specifies this.
 
 5. [x] <a class="self" href="#bidi_inline_dedicated_attr">​</a>For markup, provide dedicated attributes for control of base direction and bidirectional overrides; do not rely on the user applying style properties to arbitrary markup to achieve bidi control.
 
@@ -294,7 +296,7 @@ _There is no mechanism to set inline directionality in the metadata elements bey
 ## Referencing the Unicode Standard
 1. [x] <a class="self" href="#char_unicoderef_do">​</a>Since specifications in general need both a definition for their characters and the semantics associated with these characters, specifications <em class="rfc2119" title="SHOULD">SHOULD</em> include a reference to the Unicode Standard, whether or not they include a reference to ISO/IEC 10646. <a href="https://www.w3.org/TR/charmod/#C062">more</a>
 
-    **EPUB 3.4 Check:** the reference is: “The Unicode Standard. Unicode Consortium. URL: https://www.unicode.org/versions/latest/”
+    **EPUB 3.4 Check:** the reference is: “The Unicode Standard. Unicode Consortium. URL: https://www.unicode.org/versions/latest/ ”
 
 3. [x] <a class="self" href="#char_unicoderef_generic">​</a>A generic reference to the Unicode Standard <em class="rfc2119" title="MUST">MUST</em> be made if it is desired that characters allocated after a specification is published are usable with that specification. A specific reference to the Unicode Standard <em class="rfc2119" title="MAY">MAY</em> be included to ensure that functionality depending on a particular version is available and will not change over time. <a href="https://www.w3.org/TR/charmod/#C063">more</a>
 
@@ -346,22 +348,23 @@ _There is no mechanism to set inline directionality in the metadata elements bey
 
 ### Working with time
 
-**Check for all:** EPUB includes the `dc:date` and `dcterms:modified` elements (also defined by DCMI). The value of:
+**Check for all:** EPUB includes the `dc:date` and `dcterms:modified` elements (also defined by DCMI). Here are the document extracts for their usage:
 
-- `dc:date` is “_RECOMMENDED_ that the date string conform to [ISO8601], particularly the subset expressed in W3C Date and Time Formats [DateTime], as such strings are both human and machine readable” (see the [DCMI specification](https://w3c.github.io/epub-specs/epub34/authoring/#sec-metadata-last-modified)).
-- `dcterms:modified` “MUST be an [XMLSCHEMA-2] dateTime conformant date of the form: CCYY-MM-DDThh:mm:ssZ” (see the [DCMI specification](https://w3c.github.io/epub-specs/epub34/authoring/#sec-metadata-last-modified)).
+- `dc:date` is “_RECOMMENDED_ that the date string conform to [ISO8601], particularly the subset expressed in W3C Date and Time Formats [DateTime], as such strings are both human and machine readable” (see the section on [the dc:date element](hhttps://w3c.github.io/epub-specs/epub34/authoring/#sec-opf-dcdate)).
+- `dcterms:modified`: ”The metadata section MUST contain exactly one dcterms:modified property [dcterms] containing the last modification date. The value of this property MUST be an [iso8601-1] complete representation of a date and time of day matching the extended format: YYYY-MM-DDThh:mm:ssZ” (see the section on the [last modified date](https://w3c.github.io/epub-specs/epub34/authoring/#sec-metadata-last-modified))
+
 
 1. [x] <a class="self" href="#loc_time_preCE">​</a>When defining calendar and date systems, be sure to allow for dates prior to the common era, or at least define handling of dates outside the most common range.
-1. [x] <a class="self" href="#loc_time_utc">​</a>When defining time or date data types, ensure that the time zone or relationship to UTC is always defined.
-1. [x] <a class="self" href="#loc_time_floating">​</a>Provide a health warning for conversion of time or date data types that are "floating" to/from incremental types, referring as necessary to the <a href="https://www.w3.org/TR/timezone/"><cite>Time Zones</cite> WG Note</a>.  <a href="https://www.w3.org/TR/timezone/">more</a>
-1. [x] <a class="self" href="#loc_time_leapsec">​</a>Allow for leap seconds in date and time data types.  <a href="https://w3c.github.io/bp-i18n-specdev/#loc_time_leapsec">more</a>
-1. [x] <a class="self" href="#loc_time_consistency">​</a>Use consistent terminology when discussing date and time values. Use 'floating' time for time zone independent values.
-1. [x] <a class="self" href="#loc_time_zone_offset">​</a>Keep separate the definition of time zone from time zone offset.
-1. [x] <a class="self" href="#loc_time_zone_ids">​</a>Use IANA time zone IDs to identify time zones. Do not use offsets or LTO as a proxy for time zone.
-1. [x] <a class="self" href="#loc_time_zone_field">​</a>Use a separate field to identify time zone.
-1. [x] <a class="self" href="#loc_time_week">​</a>When defining rules for a "week", allow for culturally specific rules to be applied.  <a href="https://w3c.github.io/bp-i18n-specdev/#loc_time_week">more</a>
-1. [x] <a class="self" href="#loc_time_week_number">​</a>When defining rules for week number of year, allow for culturally specific rules to be applied.
-1. [x] <a class="self" href="#loc_time_13">​</a>When non-Gregorian calendars are permitted, note that the "month" field can go to 13 (undecimber).
+2. [x] <a class="self" href="#loc_time_utc">​</a>When defining time or date data types, ensure that the time zone or relationship to UTC is always defined.
+3. [x] <a class="self" href="#loc_time_floating">​</a>Provide a health warning for conversion of time or date data types that are "floating" to/from incremental types, referring as necessary to the <a href="https://www.w3.org/TR/timezone/"><cite>Time Zones</cite> WG Note</a>.  <a href="https://www.w3.org/TR/timezone/">more</a>
+4. [x] <a class="self" href="#loc_time_leapsec">​</a>Allow for leap seconds in date and time data types.  <a href="https://w3c.github.io/bp-i18n-specdev/#loc_time_leapsec">more</a>
+5. [x] <a class="self" href="#loc_time_consistency">​</a>Use consistent terminology when discussing date and time values. Use 'floating' time for time zone independent values.
+6. [x] <a class="self" href="#loc_time_zone_offset">​</a>Keep separate the definition of time zone from time zone offset.
+7. [x] <a class="self" href="#loc_time_zone_ids">​</a>Use IANA time zone IDs to identify time zones. Do not use offsets or LTO as a proxy for time zone.
+8. [x] <a class="self" href="#loc_time_zone_field">​</a>Use a separate field to identify time zone.
+9. [x] <a class="self" href="#loc_time_week">​</a>When defining rules for a "week", allow for culturally specific rules to be applied.  <a href="https://w3c.github.io/bp-i18n-specdev/#loc_time_week">more</a>
+10. [x] <a class="self" href="#loc_time_week_number">​</a>When defining rules for week number of year, allow for culturally specific rules to be applied.
+11. [x] <a class="self" href="#loc_time_13">​</a>When non-Gregorian calendars are permitted, note that the "month" field can go to 13 (undecimber).
 
 ### Working with personal names
 
